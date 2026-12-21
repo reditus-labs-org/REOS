@@ -73,6 +73,7 @@ reditus-engineering-os/
 │
 ├── 03-development-standards/
 │   ├── coding-standards.md                # Standard: Code quality, naming, error handling
+│   ├── frontend-conventions.md            # Standard: Web UI, accessibility & client safety
 │   ├── project-structure.md               # Standard: Repository & module layout
 │   ├── api-conventions.md                 # Standard: REST/API design & contracts
 │   ├── database-conventions.md            # Standard: Schema, migrations, indexing
@@ -95,7 +96,8 @@ reditus-engineering-os/
 └── 06-deployment-and-maintenance/
     ├── README.md                          # Standard: Environments, monitoring & incidents
     ├── DEPLOYMENT.md                      # Template: Deployment & rollback runbook
-    └── HANDOVER.md                        # Template: Technical handover & maintenance
+    ├── HANDOVER.md                        # Template: Technical handover & maintenance
+    └── POST-MORTEM.md                     # Template: Blameless incident post-mortem
 ```
 
 ---

@@ -19,6 +19,31 @@ Applies to all new repositories created at Reditus Labs.
 - Configuration **MUST** be centralized and validated at application startup—do not scatter `process.env` / `os.getenv` calls throughout business logic.
 - Tests **MUST** mirror the source structure (in `tests/` or co-located `*.test.*` files consistently within the repo).
 
+### Starter `.env.example` & `.gitignore` Snippets
+Every new repository should include baseline files like these at the root:
+
+```dotenv
+# .env.example (commit this file; never commit .env)
+APP_ENV=development
+PORT=8000
+LOG_LEVEL=INFO
+DATABASE_URL=postgresql://postgres:postgres@localhost:5432/app_dev
+LLM_API_KEY=replace-me
+```
+
+```gitignore
+# .gitignore
+.env
+.env.local
+.env.*.local
+node_modules/
+.venv/
+__pycache__/
+dist/
+build/
+.DS_Store
+```
+
 ## 4. Recommended Practices
 Use a clean, predictable top-level layout (adapt folder names to language conventions):
 

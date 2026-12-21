@@ -16,6 +16,12 @@ Applies to all projects using foundation models, embeddings, or vector retrieval
   - RAG systems **MUST** cite source document IDs/chunks when making factual claims and **MUST** instruct the model to say "I don't know" when context is insufficient.
 - **Access Control in Retrieval:** Vector/document retrieval **MUST** filter results by the authenticated user's/tenant's permissions *before* passing context to the LLM (never rely on the prompt to hide unauthorized chunks).
 - **PII & Data Privacy:** Sensitive PII **MUST** be redacted or excluded before sending payloads to external LLM providers unless an approved enterprise zero-data-retention agreement is in place.
+
+| Data Classification | Approved Inference Tier | Notes |
+| :--- | :--- | :--- |
+| Public / Synthetic | Any approved provider API | Standard rate/cost limits apply |
+| Internal / Business | Enterprise API with Zero-Data-Retention (ZDR) | No training on prompts/outputs |
+| Regulated / Sensitive PII | Self-hosted / VPC-isolated or ZDR + PII redaction | Requires Engineering & AI Lead sign-off |
 - **Timeouts, Retries & Fallbacks:** Every LLM API call **MUST** have an explicit timeout, bounded retries with exponential backoff for transient errors (`429`, `5xx`), and a graceful fallback response.
 
 ## 4. Recommended Practices
