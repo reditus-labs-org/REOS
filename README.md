@@ -29,7 +29,7 @@ REOS is deliberately practical, not an enterprise compliance framework. It gives
 | **Designing APIs & data** | Follow `api-conventions.md` and `database-conventions.md`; copy `API-SPEC.md` and `DATABASE-SCHEMA.md`. |
 | **Daily development & PRs** | Follow `01-engineering-handbook/`, `03-development-standards/`, `04-ai-engineering/`, and run `development-checklist.md` & `code-review-checklist.md`. |
 | **Testing & release** | Copy `TEST-PLAN.md` and `DEPLOYMENT.md`; complete `security-checklist.md` and `release-checklist.md`. |
-| **Handover & maintenance** | Follow `06-deployment-and-maintenance/` and complete `HANDOVER.md`. |
+| **Handover, maintenance & case studies** | Follow `06-deployment-and-maintenance/` and `07-case-studies/`; complete `HANDOVER.md` and `PRODUCT-CASE-STUDY.md` (or `FRONTEND-CASE-STUDY.md`). |
 
 ---
 
@@ -67,7 +67,6 @@ reditus-engineering-os/
 │   └── README.md                          # Git workflow, branching, commits, PRs, code review
 │
 ├── 02-product-and-architecture/
-│   ├── PRODUCT-BLUEPRINT.md               # Template: End-to-end master product blueprint / case study
 │   ├── PRD.md                             # Template: Product Requirements Document
 │   ├── HLD.md                             # Template: High-Level Design
 │   └── ADR.md                             # Template: Architecture Decision Record
@@ -99,6 +98,11 @@ reditus-engineering-os/
     ├── DEPLOYMENT.md                      # Template: Deployment & rollback runbook
     ├── HANDOVER.md                        # Template: Technical handover & maintenance
     └── POST-MORTEM.md                     # Template: Blameless incident post-mortem
+
+└── 07-case-studies/
+    ├── README.md                          # Guide: When & how to write shipped product case studies
+    ├── PRODUCT-CASE-STUDY.md              # Template: Full end-to-end shipped product case study
+    └── FRONTEND-CASE-STUDY.md             # Template: Frontend & UI engagement case study
 ```
 
 ---

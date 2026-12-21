@@ -1,9 +1,8 @@
-# Reditus Labs — Product Development Blueprint
+# Reditus Labs — Product Case Study
 
-> **Purpose & When to Use:** Copy this template into your product repository (e.g., `docs/PRODUCT-BLUEPRINT.md`) when you want **one unified end-to-end master document** covering discovery, product requirements, UX, architecture, security, testing, deployment, metrics, and handover (e.g., for client engagements or full product case studies).  
-> *Note:* For day-to-day engineering projects where different leads maintain separate living docs, prefer the modular templates (`PRD.md`, `HLD.md`, `ADR.md`, `API-SPEC.md`, `DATABASE-SCHEMA.md`, `TEST-PLAN.md`, `DEPLOYMENT.md`, `HANDOVER.md`) and link them here instead of duplicating content.
+> **Purpose & When to Use:** Copy this template into your product repository (e.g., `docs/CASE-STUDY.md`) or case-study archive for every full product shipped by Reditus Labs. It captures the complete lifecycle—from problem discovery and requirements through architecture, security, testing, deployment, metrics, and handover.
 
-**Document ID:** RL-PDS-001  
+**Document ID:** RL-CS-001  
 **Version:** 1.0  
 **Product:** [Product Name]  
 **Project Code:** [Unique Identifier]  
