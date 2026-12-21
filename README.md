@@ -67,6 +67,7 @@ reditus-engineering-os/
 │   └── README.md                          # Git workflow, branching, commits, PRs, code review
 │
 ├── 02-product-and-architecture/
+│   ├── PRODUCT-BLUEPRINT.md               # Template: End-to-end master product blueprint / case study
 │   ├── PRD.md                             # Template: Product Requirements Document
 │   ├── HLD.md                             # Template: High-Level Design
 │   └── ADR.md                             # Template: Architecture Decision Record

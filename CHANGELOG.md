@@ -27,5 +27,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   - Added `05-quality-and-security/development-checklist.md`, `code-review-checklist.md`, `security-checklist.md`, and `release-checklist.md`.
 - **Pre-v1.0.0 Enhancements:**
   - Added `.github/PULL_REQUEST_TEMPLATE.md`, `.github/CODEOWNERS`, and `.github/workflows/docs-check.yml`.
+  - Added `02-product-and-architecture/PRODUCT-BLUEPRINT.md` (end-to-end master product blueprint / case study template).
   - Added `06-deployment-and-maintenance/POST-MORTEM.md` and `03-development-standards/frontend-conventions.md`.
   - Added starter `.env.example`/`.gitignore` snippets to `project-structure.md`, AI data-tier table to `llm-rag-guidelines.md`, and illustrative examples to `HLD.md`, `API-SPEC.md`, `TEST-PLAN.md`, `DEPLOYMENT.md`, and `HANDOVER.md`.
