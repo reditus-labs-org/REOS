@@ -47,3 +47,13 @@ Applies to all backend services, frontend applications, automation scripts, and 
 
 ## 7. Exceptions
 Temporary acceptance of a known vulnerability (e.g., no upstream patch available) requires documented mitigation and sign-off from the Engineering Lead and CTO in an ADR or release note.
+
+## 8. Documents in This Section
+
+| Document | Type | Purpose |
+| :--- | :--- | :--- |
+| [TEST-PLAN.md](./TEST-PLAN.md) | Template | Project test strategy, cases, and release exit criteria |
+| [development-checklist.md](./development-checklist.md) | Checklist | Pre-PR developer self-check |
+| [code-review-checklist.md](./code-review-checklist.md) | Checklist | Reviewer verification gate |
+| [security-checklist.md](./security-checklist.md) | Checklist | Auth, input validation, secrets, AI security, and dependencies |
+| [release-checklist.md](./release-checklist.md) | Checklist | Production Go/No-Go and post-deploy verification |

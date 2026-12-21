@@ -67,11 +67,13 @@ reditus-engineering-os/
 │   └── README.md                          # Git workflow, branching, commits, PRs, code review
 │
 ├── 02-product-and-architecture/
+│   ├── README.md                          # Guide: Product & architecture templates overview
 │   ├── PRD.md                             # Template: Product Requirements Document
 │   ├── HLD.md                             # Template: High-Level Design
 │   └── ADR.md                             # Template: Architecture Decision Record
 │
 ├── 03-development-standards/
+│   ├── README.md                          # Guide: Development standards & templates overview
 │   ├── coding-standards.md                # Standard: Code quality, naming, error handling
 │   ├── frontend-conventions.md            # Standard: Web UI, accessibility & client safety
 │   ├── project-structure.md               # Standard: Repository & module layout
@@ -81,6 +83,7 @@ reditus-engineering-os/
 │   └── DATABASE-SCHEMA.md                 # Template: Database schema & migrations
 │
 ├── 04-ai-engineering/
+│   ├── README.md                          # Guide: AI engineering standards overview
 │   ├── llm-rag-guidelines.md              # Standard: LLM & RAG architecture and safety
 │   ├── agent-engineering.md               # Standard: Agent workflows & tool permissions
 │   └── ai-evaluation.md                   # Standard: Evals, reliability, cost & latency

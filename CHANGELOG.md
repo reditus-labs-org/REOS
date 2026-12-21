@@ -28,5 +28,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Pre-v1.0.0 Enhancements:**
   - Added `.github/PULL_REQUEST_TEMPLATE.md`, `.github/CODEOWNERS`, and `.github/workflows/docs-check.yml`.
   - Added `07-case-studies/` (`README.md`, `PRODUCT-CASE-STUDY.md`, `FRONTEND-CASE-STUDY.md`, and `SEO-CASE-STUDY.md`) for shipped product, frontend, and public website case studies (replacing `PRODUCT-BLUEPRINT.md`).
+  - Added folder-level `README.md` indexes for `02-product-and-architecture/`, `03-development-standards/`, and `04-ai-engineering/`, and document index tables to `05-quality-and-security/README.md` and `06-deployment-and-maintenance/README.md`.
   - Added `06-deployment-and-maintenance/POST-MORTEM.md` and `03-development-standards/frontend-conventions.md`.
   - Added starter `.env.example`/`.gitignore` snippets to `project-structure.md`, AI data-tier table to `llm-rag-guidelines.md`, and illustrative examples to `HLD.md`, `API-SPEC.md`, `TEST-PLAN.md`, `DEPLOYMENT.md`, and `HANDOVER.md`.

@@ -49,3 +49,11 @@ Applies to all deployed applications, APIs, background workers, data pipelines, 
 
 ## 7. Exceptions
 Single-environment prototypes or internal hackathons may skip Staging isolation only if they hold zero customer data and are explicitly marked non-production by the DevOps Lead.
+
+## 8. Documents in This Section
+
+| Document | Type | Purpose |
+| :--- | :--- | :--- |
+| [DEPLOYMENT.md](./DEPLOYMENT.md) | Template | Environments, secrets inventory, deploy steps, smoke tests, and rollback |
+| [HANDOVER.md](./HANDOVER.md) | Template | Setup, architecture walkthrough, operations, known issues, and sign-off |
+| [POST-MORTEM.md](./POST-MORTEM.md) | Template | 48-hour blameless incident post-mortem and preventive actions |
