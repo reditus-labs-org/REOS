@@ -1,0 +1,79 @@
+# Contributing to REOS
+
+REOS is a living engineering standard owned by the Reditus Labs team. Everyone is encouraged to propose improvements based on real project experience, but all changes must go through a Pull Request so standards remain intentional and well-reviewed.
+
+---
+
+## 1. Governance & Ownership
+
+Every standard and checklist has an assigned owner responsible for reviewing changes in their domain:
+
+| Area | Owner |
+| :--- | :--- |
+| Overall direction, scope, and releases | CTO |
+| `01-engineering-handbook/`, `03-development-standards/`, `05-quality-and-security/` | Engineering Lead |
+| `04-ai-engineering/` | AI Lead |
+| `06-deployment-and-maintenance/` | DevOps Lead |
+| `02-product-and-architecture/` templates | Engineering Lead / CTO |
+
+---
+
+## 2. How to Propose a Change
+
+1. **Create a branch** from `main` using a descriptive name:
+   - `docs/<short-topic>` for clarifications or typo fixes
+   - `feat/<short-topic>` for new standards, templates, or checklists
+   - `fix/<short-topic>` for correcting broken or overly restrictive rules
+2. **Make focused edits:** Keep changes scoped to the specific standard or template you are improving.
+3. **Update metadata:** Update the `Last Reviewed` date and `Version` (if applicable) in the modified standard's header.
+4. **Update `CHANGELOG.md`:** Add a concise entry under `[Unreleased]`.
+5. **Open a Pull Request:**
+   - Explain **why** the change is needed (cite real project friction or incidents when possible).
+   - State what projects or teams are affected.
+   - Request review from the relevant **Domain Owner** and at least **one other engineer**.
+
+---
+
+## 3. Document Conventions
+
+### Standards (`kebab-case.md` or section `README.md`)
+Every standard must include a metadata block at the top:
+
+```markdown
+> **Owner:** [Role] | **Version:** 1.0.0 | **Status:** Draft | **Last Reviewed:** YYYY-MM-DD
+```
+
+And follow this general structure (adapted to fit the topic):
+1. **Purpose** — Why this standard exists.
+2. **Scope** — Which projects and roles it applies to.
+3. **Standards** — Mandatory rules (`MUST` / `MUST NOT`).
+4. **Recommended Practices** — Encouraged patterns (`SHOULD`).
+5. **Avoid** — Common mistakes and anti-patterns.
+6. **Verification** — How reviewers check compliance.
+7. **Exceptions** — How to request and document justified deviations.
+
+### Templates (`UPPER-CASE.md`)
+Templates are copied into product repositories. Every template must include:
+- A **Document Information** block (`Project`, `Author`, `Version`, `Status`, `Last Updated`).
+- Clear **Purpose & When to Use** guidance.
+- **Instructions** for completing the document.
+- Fillable sections and a concise **Example** where helpful.
+- Technology-neutral wording unless the template is explicitly stack-specific.
+
+---
+
+## 4. Requesting Exceptions in Projects
+
+Standards are designed for the 90% case. If a project has a valid technical reason to deviate from a mandatory rule:
+1. Document the exception, rationale, and mitigation in an **ADR** (`ADR.md`) or in the **PR description**.
+2. Get sign-off from the **Project Lead** and the **Standard Owner** (or CTO for cross-cutting exceptions).
+3. If the same exception comes up repeatedly, open a PR in REOS to revise the standard.
+
+---
+
+## 5. Versioning Policy
+
+REOS uses Semantic Versioning (`MAJOR.MINOR.PATCH`) via Git tags:
+- **PATCH (`v1.0.x`):** Clarifications, typo fixes, and non-breaking improvements to examples.
+- **MINOR (`v1.x.0`):** New templates, checklists, or backward-compatible standard additions.
+- **MAJOR (`vx.0.0`):** Breaking changes to mandatory standards or repository structure.
