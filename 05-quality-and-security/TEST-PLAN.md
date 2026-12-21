@@ -79,3 +79,10 @@
 | :--- | :--- | :--- | :--- |
 | Engineering Lead | [...] | Pending | YYYY-MM-DD |
 | QA / Project Lead | [...] | Pending | YYYY-MM-DD |
+
+---
+
+## Example (Illustrative Snippet)
+
+> **TC-01 (Invoice Extraction Happy Path):** Given a valid 2-page PDF invoice, when `POST /v1/invoices` is called and the worker completes with a mocked LLM response, then `GET /v1/invoices/{id}` returns `status: "ready_for_review"` with `total_amount` matching the expected fixture.
+

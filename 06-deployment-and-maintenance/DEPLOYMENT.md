@@ -71,3 +71,11 @@
 3. **Verify & Communicate:**
    - [ ] Confirm health check and core flow pass.
    - [ ] Notify team in incident/release channel and open a post-mortem if production was impacted.
+
+---
+
+## Example (Illustrative Snippet)
+
+> **Smoke Test:** `curl -fsS https://app.example.com/health` returns `{"status":"ok","version":"1.2.0"}`.  
+> **Rollback:** Trigger GitHub Actions `deploy.yml` with `image_tag=v1.1.9`; if migration `0012` ran, no down-migration is required because `0012` only added a nullable column.
+

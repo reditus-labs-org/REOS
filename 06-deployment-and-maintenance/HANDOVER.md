@@ -85,3 +85,10 @@
 | :--- | :--- | :--- |
 | Outgoing Lead | [...] | YYYY-MM-DD |
 | Receiving Maintainer | [...] | YYYY-MM-DD |
+
+---
+
+## Example (Illustrative Snippet)
+
+> **Known Issue:** Bulk CSV export (`GET /v1/invoices/export`) times out above 50k rows. **Workaround:** Filter by a 30-day `created_at` window. **Tracked in:** `INV-118` (planned async export in v1.2).
+

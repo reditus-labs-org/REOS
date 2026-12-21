@@ -103,3 +103,10 @@
 | Version | Date | Change Summary |
 | :--- | :--- | :--- |
 | 0.1.0 | YYYY-MM-DD | Initial draft |
+
+---
+
+## Example (Illustrative Snippet)
+
+> **`POST /v1/invoices` (`201 Created`):** Accepts `{ "file_url": "https://...", "vendor_id": "vnd_89" }` with `Idempotency-Key` header; returns `{ "id": "inv_402", "status": "pending", "created_at": "2026-12-21T06:00:00Z" }`. Missing `vendor_id` returns `400 VALIDATION_ERROR`.
+

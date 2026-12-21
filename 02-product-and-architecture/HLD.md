@@ -94,3 +94,10 @@ flowchart LR
 | :--- | :--- | :--- | :--- |
 | Engineering Lead | [...] | Pending | YYYY-MM-DD |
 | DevOps / AI Lead (if applicable) | [...] | Pending | YYYY-MM-DD |
+
+---
+
+## Example (Illustrative Snippet)
+
+> **Primary Flow (Invoice Extraction):** User uploads PDF via `POST /v1/invoices` → API stores file in Object Storage, creates a `pending` row in PostgreSQL, and enqueues a job → Worker extracts structured fields via LLM (30s timeout, JSON schema enforced), saves confidence score, and updates status to `ready_for_review`.
+
