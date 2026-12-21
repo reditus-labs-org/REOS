@@ -102,7 +102,8 @@ reditus-engineering-os/
 └── 07-case-studies/
     ├── README.md                          # Guide: When & how to write shipped product case studies
     ├── PRODUCT-CASE-STUDY.md              # Template: Full end-to-end shipped product case study
-    └── FRONTEND-CASE-STUDY.md             # Template: Frontend & UI engagement case study
+    ├── FRONTEND-CASE-STUDY.md             # Template: Frontend & UI engagement case study
+    └── SEO-CASE-STUDY.md                  # Template: Public SEO-optimized website case study
 ```
 
 ---

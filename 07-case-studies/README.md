@@ -14,6 +14,7 @@ Applies to all shipped products, client engagements, and standalone frontend bui
 | :--- | :--- |
 | **`PRODUCT-CASE-STUDY.md`** | Full end-to-end products (discovery, PRD, UX, backend/data, security, deployment, metrics, handover). |
 | **`FRONTEND-CASE-STUDY.md`** | Frontend-focused builds, web apps, dashboards, or UI/UX modernization engagements. |
+| **`SEO-CASE-STUDY.md`** | Public, SEO-optimized case studies for publishing on the Reditus Labs website. |
 
 ## 4. Standards
 - Every shipped product **SHOULD** have a completed case study stored in its repository (e.g., `docs/CASE-STUDY.md`) or in the company's internal case-study archive before final handover.
