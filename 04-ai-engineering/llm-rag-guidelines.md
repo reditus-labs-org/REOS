@@ -1,6 +1,6 @@
 # LLM & RAG Guidelines
 
-> **Owner:** AI Lead | **Version:** 1.0.0 | **Status:** Draft | **Last Reviewed:** 2026-12-21
+> **Owner:** AI Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Ensure LLM and Retrieval-Augmented Generation (RAG) features built at Reditus Labs are grounded, secure against prompt injection, cost-controlled, and maintainable.

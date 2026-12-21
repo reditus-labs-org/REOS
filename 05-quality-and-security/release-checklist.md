@@ -1,6 +1,6 @@
 # Release Checklist
 
-> **Owner:** DevOps Lead | **Version:** 1.0.0 | **Status:** Draft | **Last Reviewed:** 2026-12-21
+> **Owner:** DevOps Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 **When to Use:** Complete as the final Go / No-Go gate before every production deployment.
 

@@ -1,6 +1,6 @@
 # Frontend Conventions
 
-> **Owner:** Engineering Lead | **Version:** 1.0.0 | **Status:** Draft | **Last Reviewed:** 2026-12-21
+> **Owner:** Engineering Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Keep web interfaces built at Reditus Labs accessible, responsive, secure, and easy to maintain across projects.

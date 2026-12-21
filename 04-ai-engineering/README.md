@@ -1,6 +1,6 @@
 # AI Engineering Standards
 
-> **Owner:** AI Lead | **Version:** 1.0.0 | **Status:** Draft | **Last Reviewed:** 2026-12-21
+> **Owner:** AI Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Ensure LLM, RAG, and agentic systems built at Reditus Labs are grounded, permission-safe, evaluated objectively, and protected by cost and latency guardrails.

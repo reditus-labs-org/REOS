@@ -1,6 +1,6 @@
 # Deployment & Maintenance Standards
 
-> **Owner:** DevOps Lead | **Version:** 1.0.0 | **Status:** Draft | **Last Reviewed:** 2026-12-21
+> **Owner:** DevOps Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Ensure every Reditus Labs system is deployed predictably, monitored in production, recoverable during incidents, and maintainable after handover.

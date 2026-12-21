@@ -1,6 +1,6 @@
 # Agent Engineering Standards
 
-> **Owner:** AI Lead | **Version:** 1.0.0 | **Status:** Draft | **Last Reviewed:** 2026-12-21
+> **Owner:** AI Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Define safety, reliability, and architectural boundaries for autonomous and semi-autonomous AI agents so they cannot take unintended destructive actions or run away on cost.

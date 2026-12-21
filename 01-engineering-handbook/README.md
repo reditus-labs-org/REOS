@@ -1,6 +1,6 @@
 # Engineering Handbook
 
-> **Owner:** Engineering Lead | **Version:** 1.0.0 | **Status:** Draft | **Last Reviewed:** 2026-12-21
+> **Owner:** Engineering Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Establish a consistent, predictable workflow for how Reditus Labs engineers use Git, write commits, open Pull Requests, and review code.

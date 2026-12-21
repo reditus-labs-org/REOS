@@ -1,6 +1,6 @@
 # Project Structure Standards
 
-> **Owner:** Engineering Lead | **Version:** 1.0.0 | **Status:** Draft | **Last Reviewed:** 2026-12-21
+> **Owner:** Engineering Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Provide a predictable repository layout so any engineer can navigate a new Reditus Labs project in minutes and locate docs, source code, configuration, and tests immediately.
