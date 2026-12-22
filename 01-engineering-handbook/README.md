@@ -46,7 +46,7 @@ Applies to all engineers, contractors, and automated bots contributing to any Re
 - Rubber-stamping large PRs without reading the diff.
 
 ## 6. Verification
-- Branch protection rules on `main` enforce PRs, CI status checks, and minimum 1 approval.
+- Active multi-contributor product repositories **SHOULD** enable branch protection rules on `main` to enforce PRs, CI status checks, and required approvals.
 - Reviewers check commit format, PR description completeness, and checklist items before approving.
 
 ## 7. Exceptions

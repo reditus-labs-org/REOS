@@ -98,7 +98,7 @@
 ## 7. Ready to Build [Outcome / Solution Type]?
 *Include a clear, low-friction call to action and internal links to relevant Reditus Labs pages.*
 
-Looking to solve a similar challenge in **[domain/technology]**? [Talk to our engineering team](/contact) or explore our [engineering capabilities](/services).
+Looking to solve a similar challenge in **[domain/technology]**? [Talk to our engineering team](/#contact) or explore our [engineering capabilities](/#services).
 
 ---
 
@@ -109,5 +109,5 @@ Looking to solve a similar challenge in **[domain/technology]**? [Talk to our en
 - [ ] **Meta Tags:** Meta title is 50–60 characters; meta description is 140–155 characters; clean URL slug set.
 - [ ] **Images & Media:** All images compressed (WebP/AVIF), sized properly, and have descriptive `alt` text.
 - [ ] **Internal Linking:** Links to at least 2 relevant Reditus Labs service/solution or contact pages.
-- [ ] **Structured Data:** `Article` / `CaseStudy` JSON-LD schema and OpenGraph (`og:title`, `og:description`, `og:image`) configured in CMS/frontend.
+- [ ] **Structured Data:** `Article` JSON-LD schema and OpenGraph (`og:title`, `og:description`, `og:image`) configured in CMS/frontend.
 - [ ] **Proofread:** Checked for readability, active voice, and factual accuracy against internal case study data.

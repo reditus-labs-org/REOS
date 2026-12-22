@@ -58,10 +58,16 @@ Keep this repository independent from individual product repositories. Existing 
 ## 6. Repository Structure
 
 ```text
-reditus-engineering-os/
+REOS/
+├── .github/
+│   ├── PULL_REQUEST_TEMPLATE.md           # Standard PR checklist and links
+│   └── workflows/
+│       └── docs-check.yml                 # CI workflow for relative Markdown links
 ├── README.md                              # Overview, adoption guide, and navigation
 ├── CONTRIBUTING.md                        # How to propose changes and governance rules
 ├── CHANGELOG.md                           # Version history and release notes
+├── LICENSE                                # Proprietary Reditus Labs license
+├── SECURITY.md                            # Vulnerability reporting policy
 │
 ├── 01-engineering-handbook/
 │   └── README.md                          # Git workflow, branching, commits, PRs, code review
@@ -96,12 +102,12 @@ reditus-engineering-os/
 │   ├── security-checklist.md              # Checklist: Security & secrets verification
 │   └── release-checklist.md               # Checklist: Production release gate
 │
-└── 06-deployment-and-maintenance/
-    ├── README.md                          # Standard: Environments, monitoring & incidents
-    ├── DEPLOYMENT.md                      # Template: Deployment & rollback runbook
-    ├── HANDOVER.md                        # Template: Technical handover & maintenance
-    └── POST-MORTEM.md                     # Template: Blameless incident post-mortem
-
+├── 06-deployment-and-maintenance/
+│   ├── README.md                          # Standard: Environments, monitoring & incidents
+│   ├── DEPLOYMENT.md                      # Template: Deployment & rollback runbook
+│   ├── HANDOVER.md                        # Template: Technical handover & maintenance
+│   └── POST-MORTEM.md                     # Template: Blameless incident post-mortem
+│
 └── 07-case-studies/
     ├── README.md                          # Guide: When & how to write shipped product case studies
     ├── PRODUCT-CASE-STUDY.md              # Template: Full end-to-end shipped product case study
