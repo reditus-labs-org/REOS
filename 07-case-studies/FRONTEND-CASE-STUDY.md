@@ -63,8 +63,8 @@
 
 ## 02.3 Responsive Breakpoints
 - **Mobile (`< 640px`):** [Layout adaptation]
-- **Tablet (`640px – 1024px`):** [Layout adaptation]
-- **Desktop (`> 1024px`):** [Layout adaptation]
+- **Tablet (`640px – 1023px`):** [Layout adaptation]
+- **Desktop (`>= 1024px`):** [Layout adaptation]
 
 ---
 

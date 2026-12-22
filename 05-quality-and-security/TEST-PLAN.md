@@ -53,7 +53,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | TC-01 | [Valid user login & token refresh] | [Active user account] | [Returns 200 with valid JWT] | Integration | Pending |
 | TC-02 | [Unauthorized access to admin route] | [Standard user token] | [Returns 403 FORBIDDEN] | Integration | Pending |
-| TC-03 | [Graceful handling of LLM/API timeout] | [Upstream returns 504] | [Retries once, then returns fallback error] | Integration | Pending |
+| TC-03 | [Graceful handling of LLM/API timeout] | [Upstream returns 504] | [Bounded retries with exponential backoff, then returns fallback error] | Integration | Pending |
 
 ---
 

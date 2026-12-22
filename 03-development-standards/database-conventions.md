@@ -6,11 +6,11 @@
 Keep database schemas clean, performant, and safe to evolve in production without data loss or downtime.
 
 ## 2. Scope
-Applies to all relational databases, document stores, and vector databases used in Reditus Labs projects.
+Applies to all relational databases used in Reditus Labs projects. (Document stores and vector databases follow `DATABASE-SCHEMA.md` and `04-ai-engineering/llm-rag-guidelines.md`.)
 
 ## 3. Standards
 - **Naming:** Table and column names **MUST** use `snake_case` (e.g., `user_accounts`, `created_at`). Tables **MUST** use plural nouns.
-- **Primary Keys & Timestamps:** Every table **MUST** have a primary key (`id`, preferring UUID or monotonic ULID/BIGINT) and audit timestamps (`created_at`, `updated_at`) in UTC (`timestamptz`).
+- **Primary Keys & Timestamps:** Every table **MUST** have a primary key (`id`, preferring `UUIDv7`, `ULID`, or monotonic `BIGINT` to avoid random B-tree fragmentation) and audit timestamps (`created_at`, `updated_at`) stored as timezone-aware UTC timestamps.
 - **Constraints & Integrity:** Foreign keys, `NOT NULL`, and `UNIQUE` constraints **MUST** be enforced at the database level, not only in application code.
 - **Parameterized Queries:** All queries **MUST** use parameterized bindings or ORM query builders.
 - **Migrations:**
@@ -26,7 +26,7 @@ Applies to all relational databases, document stores, and vector databases used 
 ## 5. Avoid
 - `SELECT *` in application queries—explicitly select needed columns.
 - N+1 query patterns inside loops.
-- Running long-running table locks (`ALTER TABLE ... ADD COLUMN ... DEFAULT` on massive tables without checking engine lock behavior) during peak traffic.
+- Running unbatched data backfills, blocking index builds (prefer concurrent/online index creation), or long-running transactions that hold locks during peak traffic.
 - Storing unencrypted secrets or raw sensitive tokens in database columns.
 
 ## 6. Verification
