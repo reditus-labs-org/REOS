@@ -25,7 +25,7 @@ REOS is deliberately practical, not an enterprise compliance framework. It gives
 
 | Stage | Tier 1 (Full Product) | Tier 2 (Small-Work Track — see [TIERS.md](./TIERS.md)) |
 | :--- | :--- | :--- |
-| **Starting a project** | Copy `PRD.md`, `HLD.md`, and `ADR.md`; review `project-structure.md`. | Copy `PRD.md` (1-page variant: sections 1, 3, 4, 6) and `ADR.md` only if a choice is expensive to reverse. |
+| **Starting a project** | Copy `PRD.md`, `HLD.md`, and `ADR.md`; review `project-structure.md`. | Copy `PRD.md` (1-page variant: sections 1, 3, 6, 8) and `ADR.md` only if a choice is expensive to reverse. |
 | **Designing APIs & data** | Follow `api-conventions.md` & `database-conventions.md`; copy `API-SPEC.md` & `DATABASE-SCHEMA.md`. | Not required (no custom backend or customer PII). |
 | **Daily development & PRs** | Follow `01-engineering-handbook/`, `03-development-standards/`, `04-ai-engineering/`, and checklists. | Same safety rules (`development-checklist.md`); solo self-review allowed when working alone. |
 | **Testing & release** | Copy `TEST-PLAN.md` (major releases) & `DEPLOYMENT.md`; complete `security-checklist.md` & `release-checklist.md`. | PRD acceptance criteria serve as exit criteria; complete `security-checklist.md` when auth/data/deps change. |
@@ -133,7 +133,7 @@ REOS/
 
 ## 8. Proposing Changes
 
-No one should silently alter a company-wide standard. All updates to REOS go through Pull Requests with owner review. See [CONTRIBUTING.md](./CONTRIBUTING.md) for the exact workflow.
+No one should silently alter a company-wide standard. All updates to REOS go through Pull Requests reviewed by the relevant owner in Section 7 (see [CONTRIBUTING.md](./CONTRIBUTING.md) for the exact workflow and solo Tier 2 path).
 
 ---
 

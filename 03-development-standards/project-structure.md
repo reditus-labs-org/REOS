@@ -18,7 +18,7 @@ Applies to all new repositories created at Reditus Labs.
 
   | Tier 1 (Full Product) | Tier 2 (Small-Work Track) |
   | :--- | :--- |
-  | `PRD.md`, `HLD.md`, `ADR.md`, `API-SPEC.md`, `DATABASE-SCHEMA.md`, `TEST-PLAN.md`, `DEPLOYMENT.md`, `HANDOVER.md` | One-page `PRD.md` (sections 1, 3, 4, 6), conditional `ADR.md`, `HANDOVER.md` (with inline deploy/rollback), `SEO-CASE-STUDY.md` (or `FRONTEND-CASE-STUDY.md`) |
+  | `PRD.md`, `HLD.md`, `ADR.md`, `API-SPEC.md`, `DATABASE-SCHEMA.md`, `TEST-PLAN.md`, `DEPLOYMENT.md`, `HANDOVER.md` | One-page `PRD.md` (sections 1, 3, 6, 8), conditional `ADR.md`, `HANDOVER.md` (with inline deploy/rollback), `SEO-CASE-STUDY.md` (or `FRONTEND-CASE-STUDY.md`) |
 - Source code **MUST** separate entry points/transport (routes, CLI, UI) from core business logic (services/domain) and data access (repositories/clients).
 - Configuration **MUST** be centralized and validated at application startup—do not scatter `process.env` / `os.getenv` calls throughout business logic.
 - Tests **MUST** mirror the source structure (in `tests/` or co-located `*.test.*` files consistently within the repo).

@@ -8,8 +8,30 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+- Corrected Tier 2 one-page `PRD.md` section references to `1, 3, 6, 8` across all docs.
+- Fixed section numbering in `PRODUCT-CASE-STUDY.md` (`11`–`13` and `13.1`).
+- Replaced undefined `Domain Owner` / `Standard Owner` terms with Governance table owner references.
+- Included interns in `LICENSE` Section 1 authorized users.
+
+---
+
+## [1.0.1] - 2026-12-22
+
 ### Added
 - Added proprietary and confidential `LICENSE` for Reditus Labs and linked it from `README.md`.
+- Added `SECURITY.md` with `redituslabs@gmail.com` vulnerability reporting contact.
+- Added `TIERS.md` (Tier 1 vs. Tier 2 small-work track) and `GLOSSARY.md` (gating definitions).
+
+### Changed
+- Assigned named owners (**Rahul Balaskandan**, **Ronnie A Jeffrey**, **John Jusvin J**, **Aswath S**) across all standards, checklists, templates, and exception paths.
+- Updated `.github/PULL_REQUEST_TEMPLATE.md` for Linear (`RED-123`) and solo Tier 2 self-review.
+- Deduplicated `PRODUCT-CASE-STUDY.md` to link to `PRD.md`, `HLD.md`, `API-SPEC.md`, `DATABASE-SCHEMA.md`, `TEST-PLAN.md`, `DEPLOYMENT.md`, and `HANDOVER.md`, and standardized `Document Information` blocks across all case-study templates.
+- Updated `database-conventions.md` (`UUIDv7`/`ULID`, UTC timestamps, relational scope, real lock risks), `release-checklist.md` (pre-deploy tagging, Tier 2 gating), `api-conventions.md`/`API-SPEC.md` (`422`), and `agent-engineering.md` (pre-authorized client automations + PII-redacted traces).
+
+### Fixed
+- Removed dead `.github/CODEOWNERS`, pinned `docs-check.yml` actions by commit SHA with `permissions: contents: read`, and fixed `SEO-CASE-STUDY.md` CTA URLs and `Article` structured data.
+- Fixed `README.md` directory tree, `01-engineering-handbook/README.md` branch-protection claim, `FRONTEND-CASE-STUDY.md` breakpoints, and missing index sections.
 
 ---
 

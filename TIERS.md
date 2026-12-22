@@ -22,7 +22,7 @@ If **any** of the above is false (e.g., custom backend, database, auth, payments
 
 | Lifecycle Stage | Tier 1 (Full Product) | Tier 2 (Small-Work Track) |
 | :--- | :--- | :--- |
-| **Kickoff / Scope** | Full `PRD.md` + `HLD.md` | **One-page `PRD.md`** (Sections 1, 3, 4, and 6 only: Problem, Scope, Acceptance Criteria, Sign-off) |
+| **Kickoff / Scope** | Full `PRD.md` + `HLD.md` | **One-page `PRD.md`** (Sections 1, 3, 6, and 8 only: Problem, Scope, Acceptance Criteria, Approval) |
 | **Decisions** | `ADR.md` for all significant decisions | **One `ADR.md` only** if a choice is expensive to reverse (hosting, CMS, payments, auth) |
 | **Contracts** | `API-SPEC.md`, `DATABASE-SCHEMA.md` | Not required |
 | **Testing** | `TEST-PLAN.md` (for major releases) + automated tests | No separate `TEST-PLAN.md`; PRD acceptance criteria serve as exit criteria |

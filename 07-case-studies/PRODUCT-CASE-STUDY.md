@@ -278,33 +278,33 @@ Document local, development, staging and production environments.
 
 ---
 
-## 12. PRODUCT METRICS AND EVALUATION
+## 11. PRODUCT METRICS AND EVALUATION
 
-## 12.1 Primary Success Metric
+## 11.1 Primary Success Metric
 
 Identify the single most important indicator of product success.
 
-## 12.2 Supporting Metrics
+## 11.2 Supporting Metrics
 
 | Metric | Definition | Baseline | Target | Measurement Method |
 |---|---|---|---|---|
 | | | | | |
 
-## 12.3 Product Analytics
+## 11.3 Product Analytics
 
 Define relevant events and tracking requirements.
 
-## 12.4 Evaluation Results
+## 11.4 Evaluation Results
 
 Record actual results against targets.
 
-## 12.5 User Feedback
+## 11.5 User Feedback
 
 Document feedback and resulting product changes.
 
 ---
 
-## 13. DECISIONS AND CHANGELOG
+## 12. DECISIONS AND CHANGELOG
 
 *Link to project ADRs and `CHANGELOG.md` rather than duplicating decision logs or version tables.*
 
@@ -314,14 +314,14 @@ Document feedback and resulting product changes.
 
 ---
 
-## 14. HANDOVER AND MAINTENANCE SUMMARY
+## 13. HANDOVER AND MAINTENANCE SUMMARY
 
 *Link to `HANDOVER.md` rather than duplicating operational ownership, access, and maintenance checklists here.*
 
 - **Handover Doc Link:** [docs/HANDOVER.md]
 - **Future Roadmap & Lessons Learned:** [...]
 
-## 14.6 Final Handover Approval
+## 13.1 Final Handover Approval
 
 - Ronnie A Jeffrey (CTO) approval:
 - John Jusvin J (COO) approval:

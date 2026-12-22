@@ -29,7 +29,7 @@ Every standard and checklist has an assigned owner responsible for reviewing cha
 5. **Open a Pull Request:**
    - Explain **why** the change is needed (cite real project friction or incidents when possible).
    - State what projects or teams are affected.
-   - Request review from the relevant **Domain Owner** (or follow the solo/Tier 2 self-review path in `01-engineering-handbook/README.md` when working alone on a small-work repo).
+   - Request review from the relevant owner in the Governance table above (or follow the solo/Tier 2 self-review path in `01-engineering-handbook/README.md` when working alone on a small-work repo).
 
 ---
 
@@ -65,7 +65,7 @@ Templates are copied into product repositories. Every template must include:
 
 Standards are designed for the 90% case. If a project has a valid technical reason to deviate from a mandatory rule:
 1. Document the exception, rationale, and mitigation in an **ADR** (`ADR.md`) or in the **PR description**.
-2. Get sign-off from **John Jusvin J (COO)** and the **Standard Owner** (or **Ronnie A Jeffrey (CTO)** / **Rahul Balaskandan (CEO)** for cross-cutting exceptions).
+2. Get sign-off from **John Jusvin J (COO)** and the relevant area owner from the Governance table above (or **Ronnie A Jeffrey (CTO)** / **Rahul Balaskandan (CEO)** for cross-cutting exceptions).
 3. If the same exception comes up repeatedly, open a PR in REOS to revise the standard.
 
 ---
