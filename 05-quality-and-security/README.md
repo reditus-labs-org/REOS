@@ -13,7 +13,7 @@ Applies to all backend services, frontend applications, automation scripts, and 
 ### Testing Expectations
 - All new business logic and bug fixes **MUST** include automated tests (unit and/or integration).
 - Critical user journeys and auth boundaries **MUST** have integration or E2E test coverage.
-- Production releases **MUST** be backed by a completed `TEST-PLAN.md` for major releases.
+- Tier 1 major releases (see `GLOSSARY.md`) **MUST** be backed by a completed `TEST-PLAN.md`. Minor releases and Tier 2 projects use PR checks and PRD acceptance criteria as their exit criteria.
 
 ### Input Validation & Access Control
 - All external inputs (HTTP bodies, query params, headers, webhooks, uploaded files, LLM tool arguments) **MUST** be validated at the boundary using strict schemas.

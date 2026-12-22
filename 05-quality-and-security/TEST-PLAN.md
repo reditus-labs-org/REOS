@@ -1,6 +1,6 @@
 # Test Plan
 
-> **Purpose & When to Use:** Copy this template into your product repository (e.g., `docs/TEST-PLAN.md`) before feature-complete or major release milestones. Use it to define what will be tested, how it will be verified, and what exit criteria must pass before release.
+> **Purpose & When to Use:** Copy this template into your product repository (e.g., `docs/TEST-PLAN.md`) before Tier 1 feature-complete or major release milestones (see `GLOSSARY.md` and `TIERS.md`). Tier 2 small-work projects do not require a separate `TEST-PLAN.md` and use PRD acceptance criteria as exit criteria instead.
 
 ## Document Information
 - **Project:** [Project Name]

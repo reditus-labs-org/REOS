@@ -17,7 +17,8 @@ Applies to all shipped products, client engagements, and standalone frontend bui
 | **`SEO-CASE-STUDY.md`** | Public, SEO-optimized case studies for publishing on the Reditus Labs website. |
 
 ## 4. Standards
-- Every shipped product **SHOULD** have a completed case study stored in its repository (e.g., `docs/CASE-STUDY.md`) or in the company's internal case-study archive before final handover.
+- Every shipped **Tier 1** product **MUST** have a completed case study (`PRODUCT-CASE-STUDY.md` or `FRONTEND-CASE-STUDY.md`) stored in its repository (e.g., `docs/CASE-STUDY.md`) or in the company's internal archive before final handover.
+- Every shipped **Tier 2** small-work project **SHOULD** have a completed `SEO-CASE-STUDY.md` (or `FRONTEND-CASE-STUDY.md`).
 - Case studies **MUST NOT** expose client secrets, internal credentials, or confidential PII if shared outside the project team.
 - Metrics and outcomes **MUST** cite real baselines and measured results (never fabricated numbers).
 

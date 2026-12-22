@@ -23,13 +23,13 @@ REOS is deliberately practical, not an enterprise compliance framework. It gives
 
 ## 3. When Should Engineers Use It?
 
-| Stage | What to Use |
-| :--- | :--- |
-| **Starting a project** | Copy `PRD.md`, `HLD.md`, and `ADR.md` into the product repository; review `project-structure.md`. |
-| **Designing APIs & data** | Follow `api-conventions.md` and `database-conventions.md`; copy `API-SPEC.md` and `DATABASE-SCHEMA.md`. |
-| **Daily development & PRs** | Follow `01-engineering-handbook/`, `03-development-standards/`, `04-ai-engineering/`, and run `development-checklist.md` & `code-review-checklist.md`. |
-| **Testing & release** | Copy `TEST-PLAN.md` and `DEPLOYMENT.md`; complete `security-checklist.md` and `release-checklist.md`. |
-| **Handover, maintenance & case studies** | Follow `06-deployment-and-maintenance/` and `07-case-studies/`; complete `HANDOVER.md` and `PRODUCT-CASE-STUDY.md` (or `FRONTEND-CASE-STUDY.md`). |
+| Stage | Tier 1 (Full Product) | Tier 2 (Small-Work Track — see [TIERS.md](./TIERS.md)) |
+| :--- | :--- | :--- |
+| **Starting a project** | Copy `PRD.md`, `HLD.md`, and `ADR.md`; review `project-structure.md`. | Copy `PRD.md` (1-page variant: sections 1, 3, 4, 6) and `ADR.md` only if a choice is expensive to reverse. |
+| **Designing APIs & data** | Follow `api-conventions.md` & `database-conventions.md`; copy `API-SPEC.md` & `DATABASE-SCHEMA.md`. | Not required (no custom backend or customer PII). |
+| **Daily development & PRs** | Follow `01-engineering-handbook/`, `03-development-standards/`, `04-ai-engineering/`, and checklists. | Same safety rules (`development-checklist.md`); solo self-review allowed when working alone. |
+| **Testing & release** | Copy `TEST-PLAN.md` (major releases) & `DEPLOYMENT.md`; complete `security-checklist.md` & `release-checklist.md`. | PRD acceptance criteria serve as exit criteria; complete `security-checklist.md` when auth/data/deps change. |
+| **Handover, maintenance & case studies** | Complete `HANDOVER.md` and `PRODUCT-CASE-STUDY.md` (or `FRONTEND-CASE-STUDY.md`). | Complete `HANDOVER.md` (sections 1, 2, 4, 5 + inline deploy/rollback) and `SEO-CASE-STUDY.md` (or `FRONTEND-CASE-STUDY.md`). |
 
 ---
 
@@ -68,6 +68,8 @@ REOS/
 ├── CHANGELOG.md                           # Version history and release notes
 ├── LICENSE                                # Proprietary Reditus Labs license
 ├── SECURITY.md                            # Vulnerability reporting policy
+├── TIERS.md                               # Tier 1 vs. Tier 2 (small-work track) criteria
+├── GLOSSARY.md                            # Definitions for release, bug, and decision gates
 │
 ├── 01-engineering-handbook/
 │   └── README.md                          # Git workflow, branching, commits, PRs, code review

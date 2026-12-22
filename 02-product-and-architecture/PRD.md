@@ -1,6 +1,8 @@
 # Product Requirements Document (PRD)
 
 > **Purpose & When to Use:** Copy this template into your product repository (e.g., `docs/PRD.md`) when starting a new product, major feature, or significant system change. Complete and review it **before** writing architecture designs or production code so engineering and stakeholders align on what is being built and why.
+>
+> **Tier 2 (Small-Work Track) Variant:** For projects under 4 weeks with no custom backend and no customer PII (see `TIERS.md`), use a **1-page PRD** containing only **Sections 1 (Problem Statement), 3 (Scope), 4 (Acceptance Criteria), and 6 (Approval)**—omit the remaining sections.
 
 ## Document Information
 - **Project:** [Project Name]
