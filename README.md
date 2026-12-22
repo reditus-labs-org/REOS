@@ -39,7 +39,7 @@ REOS separates **non-negotiable rules** from **helpful guidance** and **copyable
 
 - **Mandatory Standards (`Standards` sections):** Rules every project **must** follow. Deviations require an approved exception documented via ADR or PR.
 - **Recommended Practices (`Recommended Practices` sections):** Proven patterns encouraged by Reditus Labs. Teams **should** adopt them unless there is a clear reason not to.
-- **Templates (`UPPER-CASE.md`):** Starting documents designed to be copied into a product repository and filled in for that specific project.
+- **Templates (uppercase filenames, e.g., `PRD.md`):** Starting documents designed to be copied into a product repository and filled in for that specific project.
 - **Checklists (`*-checklist.md`):** Practical verification gates used before merging code, releasing to production, or handing over a system.
 
 ---
@@ -49,7 +49,7 @@ REOS separates **non-negotiable rules** from **helpful guidance** and **copyable
 Keep this repository independent from individual product repositories. Existing projects must never break unexpectedly when central standards evolve.
 
 1. **Pin a version:** Reference a specific REOS release tag (e.g., `v1.0.0`) rather than tracking `main` blindly.
-2. **Copy templates:** Copy the needed `UPPER-CASE.md` templates into your product repository (e.g., under `docs/`) and tailor them to your project.
+2. **Copy templates:** Copy the needed uppercase template files (e.g., `PRD.md`, `HANDOVER.md`) into your product repository (e.g., under `docs/`) and tailor them to your project.
 3. **Reference standards:** Link to the pinned REOS version in your project's `README.md` (e.g., `REOS Baseline: v1.0.0`) and use the checklists during PR reviews and releases.
 4. **Upgrade deliberately:** When a new REOS release is published, review [CHANGELOG.md](./CHANGELOG.md) and adopt updates at a planned point in your project cycle.
 

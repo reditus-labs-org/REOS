@@ -25,7 +25,7 @@ Every standard and checklist has an assigned owner responsible for reviewing cha
    - `feat/<short-topic>` for new standards, templates, or checklists
    - `fix/<short-topic>` for correcting broken or overly restrictive rules
 2. **Make focused edits:** Keep changes scoped to the specific standard or template you are improving.
-3. **Update metadata:** Update the `Last Reviewed` date and `Version` (if applicable) in the modified standard's header.
+3. **Update metadata:** Update the `Last Reviewed` date in the modified standard's header.
 4. **Update `CHANGELOG.md`:** Add a concise entry under `[Unreleased]`.
 5. **Open a Pull Request:**
    - Explain **why** the change is needed (cite real project friction or incidents when possible).
@@ -36,11 +36,11 @@ Every standard and checklist has an assigned owner responsible for reviewing cha
 
 ## 3. Document Conventions
 
-### Standards (`kebab-case.md` or section `README.md`)
+### Standards (kebab-case filenames or section `README.md`)
 Every standard must include a metadata block at the top:
 
 ```markdown
-> **Owner:** [Role] | **Version:** 1.0.0 | **Status:** Draft | **Last Reviewed:** YYYY-MM-DD
+> **Owner:** [Role] | **Status:** Draft | **Last Reviewed:** YYYY-MM-DD
 ```
 
 And follow this general structure (adapted to fit the topic):
@@ -52,9 +52,9 @@ And follow this general structure (adapted to fit the topic):
 6. **Verification** — How reviewers check compliance.
 7. **Exceptions** — How to request and document justified deviations.
 
-### Templates (`UPPER-CASE.md`)
+### Templates (uppercase filenames, e.g., `PRD.md`)
 Templates are copied into product repositories. Every template must include:
-- A **Document Information** block (`Project`, `Author`, `Version`, `Status`, `Last Updated`).
+- A **Document Information** block (`Project`, `Author`, `Status`, `Last Updated`).
 - Clear **Purpose & When to Use** guidance.
 - **Instructions** for completing the document.
 - Fillable sections and a concise **Example** where helpful.

@@ -2,19 +2,19 @@
 
 > **Purpose & When to Use:** Copy this template into your product repository (e.g., `docs/CASE-STUDY.md`) or case-study archive for every full product shipped by Reditus Labs. It captures the complete lifecycle—from problem discovery and requirements through architecture, security, testing, deployment, metrics, and handover.
 
-**Document ID:** RL-CS-001  
-**Version:** 1.0  
-**Product:** [Product Name]  
-**Project Code:** [Unique Identifier]  
-**Product Owner:** [Name]  
-**Technical Lead:** [Name]  
-**Status:** Discovery / Planning / Design / Development / QA / Production / Maintenance  
-**Created:** [Date]  
-**Last Updated:** [Date]
+## Document Information
+- **Document ID:** [e.g., RL-CS-001]  
+- **Project:** [Product Name]  
+- **Project Code:** [Unique Identifier]  
+- **Product Owner:** [Name]  
+- **Technical Lead:** [Name]  
+- **Status:** Discovery / Planning / Design / Development / Review / Production / Maintenance  
+- **Created:** YYYY-MM-DD  
+- **Last Updated:** YYYY-MM-DD
 
 ---
 
-# 00. PRODUCT OVERVIEW
+## 00. PRODUCT OVERVIEW
 
 ## 00.1 Product Identity
 
@@ -63,7 +63,7 @@ List the measurable business and user outcomes.
 
 ---
 
-# 01. PROBLEM DISCOVERY
+## 01. PROBLEM DISCOVERY
 
 ## 01.1 Problem Statement
 
@@ -103,7 +103,7 @@ Identify the underlying causes rather than treating symptoms.
 
 ---
 
-# 02. MARKET AND SOLUTION RESEARCH
+## 02. MARKET AND SOLUTION RESEARCH
 
 ## 02.1 Market Context
 
@@ -141,7 +141,7 @@ Proceed / Rework / Reject
 
 ---
 
-# 03. PRODUCT REQUIREMENTS SUMMARY
+## 03. PRODUCT REQUIREMENTS SUMMARY
 
 *Link to the canonical `PRD.md` rather than duplicating full requirements here.*
 
@@ -152,7 +152,7 @@ Proceed / Rework / Reject
 
 ---
 
-# 04. FUNCTIONAL SPECIFICATION
+## 04. FUNCTIONAL SPECIFICATION
 
 ## 04.1 Product Modules
 
@@ -199,7 +199,7 @@ Document email, SMS, push, WhatsApp and in-app notifications where applicable.
 
 ---
 
-# 05. UX AND DESIGN SPECIFICATION
+## 05. UX AND DESIGN SPECIFICATION
 
 ## 05.1 Design Direction
 
@@ -239,7 +239,7 @@ Define loading, empty, success, error, disabled, offline and permission-denied s
 
 ---
 
-# 06. SYSTEM ARCHITECTURE SUMMARY
+## 06. SYSTEM ARCHITECTURE SUMMARY
 
 *Link to the canonical `HLD.md` and `ADR`s rather than duplicating full architecture specs here.*
 
@@ -249,7 +249,7 @@ Define loading, empty, success, error, disabled, offline and permission-denied s
 
 ---
 
-# 07. DATA AND API DESIGN SUMMARY
+## 07. DATA AND API DESIGN SUMMARY
 
 *Link to `DATABASE-SCHEMA.md` and `API-SPEC.md` rather than duplicating schemas and endpoints here.*
 
@@ -259,7 +259,7 @@ Define loading, empty, success, error, disabled, offline and permission-denied s
 
 ---
 
-# 08. SECURITY AND PRIVACY
+## 08. SECURITY AND PRIVACY
 
 ## 08.1 Threat Model
 
@@ -297,7 +297,7 @@ Record security tests, findings and remediation status.
 
 ---
 
-# 09. IMPLEMENTATION PLAN
+## 09. IMPLEMENTATION PLAN
 
 ## 09.1 Technology Stack
 
@@ -343,7 +343,7 @@ Document local, development, staging and production environments.
 
 ---
 
-# 10. TESTING & RELEASE SUMMARY
+## 10. TESTING & RELEASE SUMMARY
 
 *Link to `TEST-PLAN.md` and `DEPLOYMENT.md` rather than duplicating test matrices and deployment runbooks here.*
 
@@ -353,7 +353,7 @@ Document local, development, staging and production environments.
 
 ---
 
-# 12. PRODUCT METRICS AND EVALUATION
+## 12. PRODUCT METRICS AND EVALUATION
 
 ## 12.1 Primary Success Metric
 
@@ -379,7 +379,7 @@ Document feedback and resulting product changes.
 
 ---
 
-# 13. DECISIONS AND CHANGELOG
+## 13. DECISIONS AND CHANGELOG
 
 ## 13.1 Architecture Decision Records
 
@@ -402,11 +402,11 @@ Document scope changes and their impact on timeline, architecture and resources.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| 1.0 | | Initial release | |
+| [Version] | [YYYY-MM-DD] | [Summary] | [Author] |
 
 ---
 
-# 14. HANDOVER AND MAINTENANCE SUMMARY
+## 14. HANDOVER AND MAINTENANCE SUMMARY
 
 *Link to `HANDOVER.md` rather than duplicating operational ownership, access, and maintenance checklists here.*
 
@@ -423,7 +423,7 @@ Document scope changes and their impact on timeline, architecture and resources.
 
 ---
 
-# FINAL PRODUCT READINESS CHECKLIST
+## FINAL PRODUCT READINESS CHECKLIST
 
 - [ ] Problem and users validated.
 - [ ] Product requirements approved.

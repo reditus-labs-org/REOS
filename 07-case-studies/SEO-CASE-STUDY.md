@@ -2,6 +2,12 @@
 
 > **Purpose & When to Use:** Copy this template when turning a shipped project into a **public, SEO-optimized case study** for the Reditus Labs website. Unlike internal engineering case studies (`PRODUCT-CASE-STUDY.md` / `FRONTEND-CASE-STUDY.md`), this template focuses on search visibility, readability, measurable outcomes, and client confidentiality.
 
+## Document Information
+- **Project:** [Project Name]
+- **Author:** [Name / Role]
+- **Status:** Draft | In Review | Approved | Published
+- **Last Updated:** YYYY-MM-DD
+
 ---
 
 ## 0. SEO & Publishing Metadata (Do Not Publish This Table Directly)

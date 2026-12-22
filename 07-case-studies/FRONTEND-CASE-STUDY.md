@@ -2,19 +2,19 @@
 
 > **Purpose & When to Use:** Copy this template into your frontend repository (e.g., `docs/FRONTEND-CASE-STUDY.md`) or case-study archive for standalone web apps, dashboards, design systems, or UI modernization projects.
 
-**Document ID:** RL-FCS-001  
-**Version:** 1.0  
-**Product / Engagement:** [Product Name]  
-**Project Code:** [Unique Identifier]  
-**Frontend Lead:** [Name]  
-**Product / Design Lead:** [Name]  
-**Status:** Discovery / Design / Development / QA / Production / Maintenance  
-**Created:** [Date]  
-**Last Updated:** [Date]
+## Document Information
+- **Document ID:** [e.g., RL-FCS-001]  
+- **Project:** [Product / Engagement Name]  
+- **Project Code:** [Unique Identifier]  
+- **Frontend Lead:** [Name]  
+- **Product / Design Lead:** [Name]  
+- **Status:** Discovery / Design / Development / Review / Production / Maintenance  
+- **Created:** YYYY-MM-DD  
+- **Last Updated:** YYYY-MM-DD
 
 ---
 
-# 00. OVERVIEW & PRODUCT CONTEXT
+## 00. OVERVIEW & PRODUCT CONTEXT
 
 ## 00.1 Project Identity
 - **Product Name:**
@@ -33,7 +33,7 @@
 
 ---
 
-# 01. UX PROBLEM & DESIGN GOALS
+## 01. UX PROBLEM & DESIGN GOALS
 
 ## 01.1 User Pain Points
 | Pain Point | Affected User | Current Friction | Target Improvement |
@@ -47,7 +47,7 @@
 
 ---
 
-# 02. INFORMATION ARCHITECTURE & USER FLOWS
+## 02. INFORMATION ARCHITECTURE & USER FLOWS
 
 ## 02.1 Navigation & Route Map
 *List top-level routes, nested views, and role-gated sections.*
@@ -68,7 +68,7 @@
 
 ---
 
-# 03. DESIGN SYSTEM & UI STATES
+## 03. DESIGN SYSTEM & UI STATES
 
 ## 03.1 Design Tokens & Component Library
 - **UI Foundation:** [e.g., Tailwind + Radix / custom design system / MUI]
@@ -86,7 +86,7 @@
 
 ---
 
-# 04. FRONTEND ARCHITECTURE & TECH STACK
+## 04. FRONTEND ARCHITECTURE & TECH STACK
 
 ## 04.1 Stack Choices
 | Layer | Choice | Rationale |
@@ -107,7 +107,7 @@
 
 ---
 
-# 05. ACCESSIBILITY & PERFORMANCE
+## 05. ACCESSIBILITY & PERFORMANCE
 
 ## 05.1 Accessibility (a11y) Implementation
 - [ ] Semantic HTML landmarks (`<header>`, `<nav>`, `<main>`, `<button>`)
@@ -127,7 +127,7 @@
 
 ---
 
-# 06. CLIENT-SIDE SECURITY & RELIABILITY
+## 06. CLIENT-SIDE SECURITY & RELIABILITY
 
 - **Authentication & Token Storage:** [HttpOnly cookies / secure session handling]
 - **XSS & Sanitization:** [Sanitized Markdown/HTML rendering; no raw `dangerouslySetInnerHTML`]
@@ -136,7 +136,7 @@
 
 ---
 
-# 07. TESTING & QUALITY ASSURANCE
+## 07. TESTING & QUALITY ASSURANCE
 
 | Test Type | Tooling | Scope Covered | Status |
 | :--- | :--- | :--- | :--- |
@@ -147,7 +147,7 @@
 
 ---
 
-# 08. BUILD, DEPLOYMENT & HANDOVER
+## 08. BUILD, DEPLOYMENT & HANDOVER
 
 - **Hosting / CDN:** [e.g., Vercel / Cloudflare Pages / S3 + CloudFront]
 - **CI/CD Pipeline:** [Lint, typecheck, unit/E2E tests, preview deployments]
@@ -157,7 +157,7 @@
 
 ---
 
-# 09. OUTCOMES, METRICS & RETROSPECTIVE
+## 09. OUTCOMES, METRICS & RETROSPECTIVE
 
 ## 09.1 Measured Impact
 | Metric | Before | After | Notes |
@@ -173,7 +173,7 @@
 
 ---
 
-# FRONTEND CASE STUDY SIGN-OFF
+## FRONTEND CASE STUDY SIGN-OFF
 
 - [ ] All UI states (loading, empty, error) verified.
 - [ ] Accessibility and Core Web Vitals targets met.

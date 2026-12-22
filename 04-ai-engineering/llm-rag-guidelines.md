@@ -1,6 +1,6 @@
 # LLM & RAG Guidelines
 
-> **Owner:** AI Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** AI Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Ensure LLM and Retrieval-Augmented Generation (RAG) features built at Reditus Labs are grounded, secure against prompt injection, cost-controlled, and maintainable.
@@ -22,6 +22,7 @@ Applies to all projects using foundation models, embeddings, or vector retrieval
 | Public / Synthetic | Any approved provider API | Standard rate/cost limits apply |
 | Internal / Business | Enterprise API with Zero-Data-Retention (ZDR) | No training on prompts/outputs |
 | Regulated / Sensitive PII | Self-hosted / VPC-isolated or ZDR + PII redaction | Requires Engineering & AI Lead sign-off |
+
 - **Timeouts, Retries & Fallbacks:** Every LLM API call **MUST** have an explicit timeout, bounded retries with exponential backoff for transient errors (`429`, `5xx`), and a graceful fallback response.
 
 ## 4. Recommended Practices

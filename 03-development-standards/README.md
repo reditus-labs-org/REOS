@@ -1,6 +1,6 @@
 # Development Standards
 
-> **Owner:** Engineering Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Define how Reditus Labs engineers structure repositories, write maintainable backend/frontend code, design HTTP APIs, and model/migrate databases.
@@ -17,6 +17,13 @@ Define how Reditus Labs engineers structure repositories, write maintainable bac
 | [API-SPEC.md](./API-SPEC.md) | Template | Copyable API contract specification for service endpoints |
 | [DATABASE-SCHEMA.md](./DATABASE-SCHEMA.md) | Template | Copyable database schema, ER diagram, and migration plan |
 
-## 3. How to Use
-- Follow the `kebab-case.md` standards on every PR.
-- Copy `API-SPEC.md` and `DATABASE-SCHEMA.md` into your project's `docs/` folder when designing new endpoints or data models.
+## 3. Standards & How to Use
+- Follow the lowercase standard files (e.g., `coding-standards.md`, `api-conventions.md`) on every PR.
+- Copy `API-SPEC.md` and `DATABASE-SCHEMA.md` into your project's `docs/` folder when designing new endpoints or data models (Tier 1).
+
+## 4. Avoid
+- Bypassing `api-conventions.md` error envelopes or `database-conventions.md` migration safety rules.
+- Scattering raw environment variable lookups across business logic (`project-structure.md`).
+
+## 5. Verification
+- Automated linters, type checks, and schema/migration reviews run on every PR before merge.

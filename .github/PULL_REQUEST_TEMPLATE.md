@@ -16,6 +16,6 @@
 
 ## Checklist
 - [ ] Self-reviewed against `05-quality-and-security/development-checklist.md`
-- [ ] Updated `Last Reviewed` / `Version` metadata on modified standards (if applicable)
+- [ ] Updated `Last Reviewed` metadata on modified standards (if applicable)
 - [ ] Added an entry under `[Unreleased]` in `CHANGELOG.md`
 - [ ] Requested review from the relevant Domain Owner (or completed solo self-review for Tier 2 work)

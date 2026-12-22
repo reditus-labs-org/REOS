@@ -1,6 +1,6 @@
 # Case Studies Guide
 
-> **Owner:** Engineering Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Capture a complete, structured record of every product and frontend engagement Reditus Labs ships—documenting the problem, architecture, design decisions, execution, metrics, and handover in one place.
@@ -28,3 +28,6 @@ Applies to all shipped products, client engagements, and standalone frontend bui
 
 ## 6. Verification
 - Project Lead / Engineering Lead reviews the completed case study as part of project handover (`HANDOVER.md`).
+
+## 7. Exceptions
+Internal R&D prototypes or unpublished experiments may omit a case study when approved by the Engineering Lead or Project Lead.

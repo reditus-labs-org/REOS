@@ -1,6 +1,6 @@
 # Quality & Security Standards
 
-> **Owner:** Engineering Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Define minimum quality, testing, and security requirements so Reditus Labs ships reliable software without preventable vulnerabilities.
