@@ -1,0 +1,46 @@
+PROPRIETARY AND CONFIDENTIAL LICENSE
+
+Copyright (c) 2026 Reditus Labs. All rights reserved.
+
+This repository, including all documentation, engineering standards, templates,
+checklists, workflows, and associated materials ("Reditus Engineering OS" or
+"REOS"), is the proprietary and confidential intellectual property of Reditus
+Labs ("Company").
+
+1. AUTHORIZED USE
+Access to and use of this repository is strictly limited to authorized
+employees, officers, and explicitly authorized contractors of Reditus Labs
+("Authorized Users"). Authorized Users may view, clone, and use REOS solely in
+connection with internal Reditus Labs engineering work and authorized Company
+projects, including copying project templates (such as `UPPER-CASE.md` files)
+into Company-owned or Company-authorized project repositories.
+
+2. RESTRICTIONS
+Except as expressly permitted in Section 1 or in a separate written agreement
+signed by an authorized officer of Reditus Labs, you may NOT:
+  a. Copy, reproduce, distribute, publish, display, or transmit any part of
+     this repository to any third party or public forum (including public Git
+     repositories, blogs, or AI training datasets);
+  b. Sublicense, sell, rent, lease, or commercially exploit REOS or any
+     derivative works outside of Reditus Labs;
+  c. Remove or alter any copyright, confidentiality, or proprietary notices
+     contained in this repository; or
+  d. Use the "Reditus Labs" or "REOS" name, trademarks, or branding in external
+     materials without prior written consent from the Company.
+
+3. CONFIDENTIALITY & TERMINATION
+All non-public materials in this repository constitute Confidential Information
+of Reditus Labs. Upon termination of employment or engagement with Reditus Labs,
+all rights granted under this license terminate immediately, and any local
+copies must be deleted unless otherwise agreed in writing.
+
+4. NO WARRANTY
+REOS IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL REDITUS LABS BE
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS
+REPOSITORY.
+
+5. QUESTIONS & EXCEPTIONS
+For licensing questions, external sharing requests, or written exceptions,
+contact Reditus Labs leadership (CTO).

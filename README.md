@@ -127,3 +127,9 @@ reditus-engineering-os/
 ## 8. Proposing Changes
 
 No one should silently alter a company-wide standard. All updates to REOS go through Pull Requests with owner review. See [CONTRIBUTING.md](./CONTRIBUTING.md) for the exact workflow.
+
+---
+
+## 9. License
+
+This repository is proprietary and confidential to Reditus Labs. See [LICENSE](./LICENSE) for full terms.
