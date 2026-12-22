@@ -28,3 +28,6 @@ Provide copyable templates for defining *what* a product does, *how* it is archi
 
 ## 6. Verification
 - Reviewers check for linked `PRD.md`, `HLD.md` (Tier 1), and `ADR.md` on kickoff and architectural PRs.
+
+## 7. Exceptions
+Tier 2 small-work projects follow the 1-page `PRD.md` variant and only require an `ADR.md` for choices expensive to reverse (see [TIERS.md](../TIERS.md)).

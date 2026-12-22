@@ -10,7 +10,7 @@ Applies to all LLM workflows that invoke tools, execute multi-step loops, mutate
 
 ## 3. Standards
 - **Least-Privilege Tool Permissions:** Agents **MUST** only be granted the minimum tools and scopes required for their task. Read-only agents **MUST NOT** have write/delete tools.
-- **Human-in-the-Loop (HITL) Gates:** Any irreversible or high-impact action (e.g., deleting data, financial transactions, production deployments, or unapproved external communications) **MUST** require explicit human confirmation before execution. Pre-authorized client workflow automations (e.g., scheduled or trigger-based emails/messages) may execute without per-message confirmation only when the client has explicitly approved the workflow, recipient scope, and rate limits in the PRD/ADR.
+- **Human-in-the-Loop (HITL) Gates:** Any irreversible or high-impact action (see [GLOSSARY.md](../GLOSSARY.md) — e.g., deleting data, financial transactions, production deployments, or unapproved external communications) **MUST** require explicit human confirmation before execution. Pre-authorized client workflow automations (e.g., scheduled or trigger-based emails/messages) may execute without per-message confirmation only when the client has explicitly approved the workflow, recipient scope, and rate limits in the PRD/ADR.
 - **Strict Loop & Budget Caps:** Every agent loop **MUST** enforce:
   - Maximum step/iteration count (e.g., `max_steps`)
   - Maximum wall-clock timeout

@@ -104,7 +104,7 @@
 ## 7. Ready to Build [Outcome / Solution Type]?
 *Include a clear, low-friction call to action and internal links to relevant Reditus Labs pages.*
 
-Looking to solve a similar challenge in **[domain/technology]**? [Talk to our engineering team](/#contact) or explore our [engineering capabilities](/#services).
+Looking to solve a similar challenge in **[domain/technology]**? [Talk to our engineering team](https://redituslabs.com/#contact) or explore our [engineering capabilities](https://redituslabs.com/#services).
 
 ---
 

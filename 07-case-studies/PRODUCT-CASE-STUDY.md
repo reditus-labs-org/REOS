@@ -3,13 +3,10 @@
 > **Purpose & When to Use:** Copy this template into your product repository (e.g., `docs/CASE-STUDY.md`) or case-study archive for every full product shipped by Reditus Labs. It captures the complete lifecycle—from problem discovery and requirements through architecture, security, testing, deployment, metrics, and handover.
 
 ## Document Information
-- **Document ID:** [e.g., RL-CS-001]  
-- **Project:** [Product Name]  
-- **Project Code:** [Unique Identifier]  
-- **Product Owner:** [Name]  
-- **Technical Lead:** [Name]  
-- **Status:** Discovery / Planning / Design / Development / Review / Production / Maintenance  
-- **Created:** YYYY-MM-DD  
+- **Project:** [Project Name]
+- **Linear ID:** [e.g., RED-123]
+- **Author:** [Name / Role]
+- **Status:** Draft | In Review | Approved | Published
 - **Last Updated:** YYYY-MM-DD
 
 ---
@@ -50,56 +47,22 @@ Explain the product in 3–5 sentences. A person unfamiliar with the project sho
 
 List the measurable business and user outcomes.
 
-## 00.7 Scope
+## 00.7 Scope Summary
 
-**In scope:**
-- 
+*Summarize key in/out-of-scope boundaries; link to `docs/PRD.md` for full requirements.*
 
-**Out of scope:**
-- 
-
-**Future possibilities:**
-- 
+- **PRD Link:** [docs/PRD.md]
+- **In Scope:** [...]
+- **Out of Scope:** [...]
 
 ---
 
-## 01. PROBLEM DISCOVERY
+## 01. PROBLEM DISCOVERY SUMMARY
 
-## 01.1 Problem Statement
+*Capture the core problem, user pain points, and validation outcome without repeating the full `PRD.md`.*
 
-What exact problem are we solving?
-
-## 01.2 Current Situation
-
-How do users currently handle this problem?
-
-## 01.3 Pain Points
-
-| Problem | Who experiences it | Impact | Evidence |
-|---|---|---|---|
-| | | | |
-
-## 01.4 Root Cause Analysis
-
-Identify the underlying causes rather than treating symptoms.
-
-## 01.5 User Research
-
-- Interviews conducted:
-- User observations:
-- Existing workflow analysis:
-- Research sources:
-- Assumptions requiring validation:
-
-## 01.6 Problem Validation
-
-- Is the problem real?
-- How frequently does it occur?
-- How significant is the impact?
-- Are users actively seeking alternatives?
-- What evidence supports our conclusion?
-
-**Discovery conclusion:** Validated / Partially Validated / Not Validated
+- **Problem & Pain Points:** [...]
+- **Discovery Validation:** Validated / Partially Validated / Not Validated ([Evidence / Link])
 
 ---
 
@@ -152,50 +115,12 @@ Proceed / Rework / Reject
 
 ---
 
-## 04. FUNCTIONAL SPECIFICATION
+## 04. FUNCTIONAL & INTEGRATION SUMMARY
 
-## 04.1 Product Modules
+*Link to `docs/PRD.md` and `docs/HLD.md` rather than duplicating feature-by-feature specs.*
 
-| Module ID | Module | Purpose | Dependencies |
-|---|---|---|---|
-| MOD-001 | | | |
-
-## 04.2 Feature Specifications
-
-For every major feature:
-
-### Feature: [Name]
-
-- Feature ID:
-- Description:
-- Primary user:
-- Trigger:
-- Preconditions:
-- Main workflow:
-- Alternative workflows:
-- Expected output:
-- Error scenarios:
-- Business rules:
-- Permissions:
-- Acceptance criteria:
-
-## 04.3 User Journeys
-
-Document complete journeys from entry to successful completion.
-
-## 04.4 System States
-
-Define relevant states, transitions and invalid transitions.
-
-## 04.5 Notifications and Communication
-
-Document email, SMS, push, WhatsApp and in-app notifications where applicable.
-
-## 04.6 Integrations
-
-| Integration | Purpose | Data exchanged | Failure handling |
-|---|---|---|---|
-| | | | |
+- **Core Modules & User Journeys:** [...]
+- **Key External Integrations:** [...]
 
 ---
 
@@ -381,28 +306,11 @@ Document feedback and resulting product changes.
 
 ## 13. DECISIONS AND CHANGELOG
 
-## 13.1 Architecture Decision Records
+*Link to project ADRs and `CHANGELOG.md` rather than duplicating decision logs or version tables.*
 
-For significant decisions:
-
-- Decision ID:
-- Date:
-- Context:
-- Options considered:
-- Selected approach:
-- Reason:
-- Trade-offs:
-- Consequences:
-
-## 13.2 Change Requests
-
-Document scope changes and their impact on timeline, architecture and resources.
-
-## 13.3 Version History
-
-| Version | Date | Change | Author |
-|---|---|---|---|
-| [Version] | [YYYY-MM-DD] | [Summary] | [Author] |
+- **ADRs:** [docs/adr/]
+- **Changelog:** [CHANGELOG.md]
+- **Key Lessons & Trade-offs:** [...]
 
 ---
 

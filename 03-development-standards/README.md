@@ -27,3 +27,6 @@ Define how Reditus Labs engineers structure repositories, write maintainable bac
 
 ## 5. Verification
 - Automated linters, type checks, and schema/migration reviews run on every PR before merge.
+
+## 6. Exceptions
+Justified deviations from any development standard must be documented in an `ADR.md` or PR description and approved per `CONTRIBUTING.md`.

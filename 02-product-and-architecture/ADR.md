@@ -1,6 +1,6 @@
 # Architecture Decision Record (ADR)
 
-> **Purpose & When to Use:** Copy this template for every significant architectural, technology, or standards-exception decision (e.g., `docs/adr/0001-choose-postgres.md`). ADRs are immutable once accepted—if a decision changes later, create a new ADR that supersedes the old one.
+> **Purpose & When to Use:** Copy this template for every significant architectural, technology, or standards-exception decision (see [GLOSSARY.md](../GLOSSARY.md), e.g., `docs/adr/0001-choose-postgres.md`). ADRs are immutable once accepted—if a decision changes later, create a new ADR that supersedes the old one.
 
 ## Document Information
 - **Project:** [Project Name]

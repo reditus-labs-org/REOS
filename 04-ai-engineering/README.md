@@ -24,3 +24,6 @@ Ensure LLM, RAG, and agentic systems built at Reditus Labs are grounded, permiss
 
 ## 5. Verification
 - Reviewers check prompt versioning, tenant filtering, HITL/budget caps, and attached eval results on every AI PR.
+
+## 6. Exceptions
+Internal R&D prototypes without customer data may relax eval dataset and fallback requirements when explicitly marked non-production (see individual standards for details).

@@ -3,13 +3,10 @@
 > **Purpose & When to Use:** Copy this template into your frontend repository (e.g., `docs/FRONTEND-CASE-STUDY.md`) or case-study archive for standalone web apps, dashboards, design systems, or UI modernization projects.
 
 ## Document Information
-- **Document ID:** [e.g., RL-FCS-001]  
-- **Project:** [Product / Engagement Name]  
-- **Project Code:** [Unique Identifier]  
-- **Frontend Lead:** [Name]  
-- **Product / Design Lead:** [Name]  
-- **Status:** Discovery / Design / Development / Review / Production / Maintenance  
-- **Created:** YYYY-MM-DD  
+- **Project:** [Project Name]
+- **Linear ID:** [e.g., RED-123]
+- **Author:** [Name / Role]
+- **Status:** Draft | In Review | Approved | Published
 - **Last Updated:** YYYY-MM-DD
 
 ---

@@ -2,7 +2,7 @@
 <!-- What changed and why? -->
 
 ## Related Documents / Issues
-- Linear Issue: [e.g., RL-123 or URL]
+- Linear Issue: [e.g., RED-123 or URL]
 - PRD / HLD / ADR (if applicable):
 
 ## Type of Change
