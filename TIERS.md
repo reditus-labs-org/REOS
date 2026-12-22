@@ -26,7 +26,7 @@ If **any** of the above is false (e.g., custom backend, database, auth, payments
 | **Decisions** | `ADR.md` for all significant decisions | **One `ADR.md` only** if a choice is expensive to reverse (hosting, CMS, payments, auth) |
 | **Contracts** | `API-SPEC.md`, `DATABASE-SCHEMA.md` | Not required |
 | **Testing** | `TEST-PLAN.md` (for major releases) + automated tests | No separate `TEST-PLAN.md`; PRD acceptance criteria serve as exit criteria |
-| **Deployment & Handover** | `DEPLOYMENT.md` + full `HANDOVER.md` + 3 environments + `/health` | **`HANDOVER.md`** (Sections 1, 2, 4, 5 + access checklist + 10-line deploy & rollback steps inside handover); preview + Production |
+| **Deployment & Handover** | `DEPLOYMENT.md` + full `HANDOVER.md` + 3 environments + `/health` | **`HANDOVER.md`** (Sections 1, 2, 4, 5, 6 [Access Checklist], and 7 [Sign-Off] + 10-line deploy & rollback steps inside handover); preview + Production |
 | **Case Study** | **MUST** complete `PRODUCT-CASE-STUDY.md` (or `FRONTEND-CASE-STUDY.md`) | **SHOULD** complete `SEO-CASE-STUDY.md` (or `FRONTEND-CASE-STUDY.md`) |
 | **PR Review** | 1 human approval | Solo self-review allowed against `development-checklist.md` when working alone |
 

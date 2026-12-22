@@ -51,7 +51,7 @@ List the measurable business and user outcomes.
 
 *Summarize key in/out-of-scope boundaries; link to `docs/PRD.md` for full requirements.*
 
-- **PRD Link:** [docs/PRD.md]
+- **PRD Link:** `docs/PRD.md` *(replace with project link)*
 - **In Scope:** [...]
 - **Out of Scope:** [...]
 
@@ -108,7 +108,7 @@ Proceed / Rework / Reject
 
 *Link to the canonical `PRD.md` rather than duplicating full requirements here.*
 
-- **PRD Link:** [docs/PRD.md]
+- **PRD Link:** `docs/PRD.md` *(replace with project link)*
 - **Primary Goals & Target Outcomes:** [...]
 - **Key Personas:** [...]
 - **Success Criteria Summary:** [...]
@@ -168,8 +168,8 @@ Define loading, empty, success, error, disabled, offline and permission-denied s
 
 *Link to the canonical `HLD.md` and `ADR`s rather than duplicating full architecture specs here.*
 
-- **HLD Link:** [docs/HLD.md]
-- **ADRs Link:** [docs/adr/]
+- **HLD Link:** `docs/HLD.md` *(replace with project link)*
+- **ADRs Link:** `docs/adr/` *(replace with project link)*
 - **Architecture Overview:** [2–3 sentences summarizing the chosen approach and key components]
 
 ---
@@ -178,8 +178,8 @@ Define loading, empty, success, error, disabled, offline and permission-denied s
 
 *Link to `DATABASE-SCHEMA.md` and `API-SPEC.md` rather than duplicating schemas and endpoints here.*
 
-- **Database Schema Link:** [docs/DATABASE-SCHEMA.md]
-- **API Spec Link:** [docs/API-SPEC.md]
+- **Database Schema Link:** `docs/DATABASE-SCHEMA.md` *(replace with project link)*
+- **API Spec Link:** `docs/API-SPEC.md` *(replace with project link)*
 - **Key Data & Integration Notes:** [...]
 
 ---
@@ -272,8 +272,8 @@ Document local, development, staging and production environments.
 
 *Link to `TEST-PLAN.md` and `DEPLOYMENT.md` rather than duplicating test matrices and deployment runbooks here.*
 
-- **Test Plan Link:** [docs/TEST-PLAN.md]
-- **Deployment Runbook Link:** [docs/DEPLOYMENT.md]
+- **Test Plan Link:** `docs/TEST-PLAN.md` *(replace with project link)*
+- **Deployment Runbook Link:** `docs/DEPLOYMENT.md` *(replace with project link)*
 - **Release Highlights & Verification:** [...]
 
 ---
@@ -308,8 +308,8 @@ Document feedback and resulting product changes.
 
 *Link to project ADRs and `CHANGELOG.md` rather than duplicating decision logs or version tables.*
 
-- **ADRs:** [docs/adr/]
-- **Changelog:** [CHANGELOG.md]
+- **ADRs:** `docs/adr/` *(replace with project link)*
+- **Changelog:** `CHANGELOG.md` *(replace with project link)*
 - **Key Lessons & Trade-offs:** [...]
 
 ---
@@ -318,7 +318,7 @@ Document feedback and resulting product changes.
 
 *Link to `HANDOVER.md` rather than duplicating operational ownership, access, and maintenance checklists here.*
 
-- **Handover Doc Link:** [docs/HANDOVER.md]
+- **Handover Doc Link:** `docs/HANDOVER.md` *(replace with project link)*
 - **Future Roadmap & Lessons Learned:** [...]
 
 ## 13.1 Final Handover Approval

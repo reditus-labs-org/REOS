@@ -1,6 +1,6 @@
 # Contributing to REOS
 
-REOS is a living engineering standard owned by the Reditus Labs team. Everyone is encouraged to propose improvements based on real project experience, but all changes must go through a Pull Request so standards remain intentional and well-reviewed.
+REOS is a living engineering standard owned by the Reditus Labs team. Everyone is encouraged to propose improvements based on real project experience, and changes should go through a Pull Request (or direct commit by a Governance owner for REOS maintenance) so standards remain intentional and well-reviewed.
 
 ---
 
