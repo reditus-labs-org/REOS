@@ -1,6 +1,6 @@
 # Product & Architecture
 
-> **Owner:** Engineering Lead / CTO | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Provide copyable templates for defining *what* a product does, *how* it is architected, and *why* key technical decisions were made before implementation begins.

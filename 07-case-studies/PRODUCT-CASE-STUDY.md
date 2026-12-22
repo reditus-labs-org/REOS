@@ -323,8 +323,8 @@ Document feedback and resulting product changes.
 
 ## 14.6 Final Handover Approval
 
-- Engineering Lead approval:
-- Project Lead approval:
+- Ronnie A Jeffrey (CTO) approval:
+- John Jusvin J (COO) approval:
 - Product approval:
 - Client approval, where applicable:
 - Handover date:

@@ -1,6 +1,6 @@
 # Security Checklist
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 **When to Use:** Complete before initial production launch, major architecture/auth changes, or handling new sensitive data types.
 

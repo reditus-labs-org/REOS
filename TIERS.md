@@ -1,6 +1,6 @@
 # REOS Delivery Tiers (Tier 1 vs. Tier 2)
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-22
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-22
 
 ## 1. Purpose
 Right-size REOS process requirements so small, fast engagements (like marketing sites and static frontends) are not blocked by full-stack enterprise ceremony, while keeping every safety and security rule non-negotiable.

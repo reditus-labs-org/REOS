@@ -92,8 +92,8 @@
 
 | Role | Name | Status | Date |
 | :--- | :--- | :--- | :--- |
-| Product / Project Lead | [...] | Pending | YYYY-MM-DD |
-| Engineering Lead | [...] | Pending | YYYY-MM-DD |
+| John Jusvin J (COO) | [...] | Pending | YYYY-MM-DD |
+| Ronnie A Jeffrey (CTO) | [...] | Pending | YYYY-MM-DD |
 
 ---
 

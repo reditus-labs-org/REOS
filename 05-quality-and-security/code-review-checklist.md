@@ -1,6 +1,6 @@
 # Code Review Checklist
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 **When to Use:** Reviewers use this checklist to verify every Pull Request before approving. Label blocking feedback `[Blocker]` and optional suggestions `[Nit]`.
 

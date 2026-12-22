@@ -1,6 +1,6 @@
 # AI Engineering Standards
 
-> **Owner:** AI Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Ensure LLM, RAG, and agentic systems built at Reditus Labs are grounded, permission-safe, evaluated objectively, and protected by cost and latency guardrails.

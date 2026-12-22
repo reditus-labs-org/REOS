@@ -1,6 +1,6 @@
 # Case Studies Guide
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** John Jusvin J (COO) / Aswath S (Creative Director) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Capture a complete, structured record of every product and frontend engagement Reditus Labs ships—documenting the problem, architecture, design decisions, execution, metrics, and handover in one place.
@@ -27,7 +27,7 @@ Applies to all shipped products, client engagements, and standalone frontend bui
 - Link to existing ADRs, API specs, and test plans where relevant rather than duplicating raw payloads.
 
 ## 6. Verification
-- Project Lead / Engineering Lead reviews the completed case study as part of project handover (`HANDOVER.md`).
+- John Jusvin J (COO) or Aswath S (Creative Director) reviews the completed case study as part of project handover (`HANDOVER.md`).
 
 ## 7. Exceptions
-Internal R&D prototypes or unpublished experiments may omit a case study when approved by the Engineering Lead or Project Lead.
+Internal R&D prototypes or unpublished experiments may omit a case study when approved by John Jusvin J (COO) or Ronnie A Jeffrey (CTO).

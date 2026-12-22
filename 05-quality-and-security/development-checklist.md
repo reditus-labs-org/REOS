@@ -1,6 +1,6 @@
 # Development Checklist
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 **When to Use:** Complete this self-check **before** marking a Pull Request ready for review.
 

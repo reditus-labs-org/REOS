@@ -1,6 +1,6 @@
 # API Conventions
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Ensure all HTTP APIs built at Reditus Labs are consistent, predictable, versioned, and safe for internal and external consumers.

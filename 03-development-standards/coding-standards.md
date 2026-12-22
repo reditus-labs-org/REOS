@@ -1,6 +1,6 @@
 # Coding Standards
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Ensure code across Reditus Labs is readable, maintainable, consistent, and safe to modify by any engineer on the team.
@@ -33,4 +33,4 @@ Applies to all application code, libraries, infrastructure scripts, and tests wr
 - Reviewers check readability, error handling, timeouts, and absence of duplication using `code-review-checklist.md`.
 
 ## 7. Exceptions
-Legacy repositories without strict typing may adopt type annotations incrementally on touched files, provided the plan is approved by the Engineering Lead.
+Legacy repositories without strict typing may adopt type annotations incrementally on touched files, provided the plan is approved by Ronnie A Jeffrey (CTO).

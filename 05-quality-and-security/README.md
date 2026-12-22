@@ -1,6 +1,6 @@
 # Quality & Security Standards
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Define minimum quality, testing, and security requirements so Reditus Labs ships reliable software without preventable vulnerabilities.
@@ -46,7 +46,7 @@ Applies to all backend services, frontend applications, automation scripts, and 
 - Reviewers verify input validation, auth checks, and absence of hardcoded secrets using `code-review-checklist.md` and `security-checklist.md`.
 
 ## 7. Exceptions
-Temporary acceptance of a known vulnerability (e.g., no upstream patch available) requires documented mitigation and sign-off from the Engineering Lead and CTO in an ADR or release note.
+Temporary acceptance of a known vulnerability (e.g., no upstream patch available) requires documented mitigation and sign-off from Ronnie A Jeffrey (CTO) and Rahul Balaskandan (CEO) in an ADR or release note.
 
 ## 8. Documents in This Section
 

@@ -1,6 +1,6 @@
 # AI Evaluation & Reliability Standards
 
-> **Owner:** AI Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Ensure AI features are measured objectively before release and monitored continuously in production for quality, latency, and cost.

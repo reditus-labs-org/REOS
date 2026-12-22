@@ -6,7 +6,7 @@ If you discover a security vulnerability in this repository or any Reditus Labs 
 
 Instead, report it confidentially to the Reditus Labs engineering leadership:
 
-- **Email:** `security@redituslabs.com` (replace/verify with your active internal security alias if different)
+- **Email:** `redituslabs@gmail.com`
 - **GitHub:** Use GitHub Private Vulnerability Reporting on the repository's **Security** tab when enabled.
 
 ### What to Include

@@ -10,11 +10,10 @@ Every standard and checklist has an assigned owner responsible for reviewing cha
 
 | Area | Owner |
 | :--- | :--- |
-| Overall direction, scope, and releases | CTO |
-| `01-engineering-handbook/`, `03-development-standards/`, `05-quality-and-security/`, `06-deployment-and-maintenance/` | Engineering Lead |
-| `04-ai-engineering/` | AI Lead |
-| `02-product-and-architecture/` templates | Engineering Lead / CTO |
-| Project delivery and adoption | Project Lead |
+| Overall direction, scope, and releases | Rahul Balaskandan (CEO) |
+| `01-engineering-handbook/`, `02-product-and-architecture/`, `03-development-standards/`, `04-ai-engineering/`, `05-quality-and-security/`, `06-deployment-and-maintenance/` | Ronnie A Jeffrey (CTO) |
+| Project delivery, operations, and `07-case-studies/` | John Jusvin J (COO) |
+| Frontend/UX standards (`frontend-conventions.md`) and public case studies | Aswath S (Creative Director) |
 
 ---
 
@@ -66,7 +65,7 @@ Templates are copied into product repositories. Every template must include:
 
 Standards are designed for the 90% case. If a project has a valid technical reason to deviate from a mandatory rule:
 1. Document the exception, rationale, and mitigation in an **ADR** (`ADR.md`) or in the **PR description**.
-2. Get sign-off from the **Project Lead** and the **Standard Owner** (or CTO for cross-cutting exceptions).
+2. Get sign-off from **John Jusvin J (COO)** and the **Standard Owner** (or **Ronnie A Jeffrey (CTO)** / **Rahul Balaskandan (CEO)** for cross-cutting exceptions).
 3. If the same exception comes up repeatedly, open a PR in REOS to revise the standard.
 
 ---

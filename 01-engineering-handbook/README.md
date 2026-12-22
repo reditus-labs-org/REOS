@@ -1,6 +1,6 @@
 # Engineering Handbook
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Establish a consistent, predictable workflow for how Reditus Labs engineers use Git, write commits, open Pull Requests, and review code.
@@ -50,4 +50,4 @@ Applies to all engineers, contractors, and automated bots contributing to any Re
 - Reviewers check commit format, PR description completeness, and checklist items before approving.
 
 ## 7. Exceptions
-Emergency hotfixes to restore a broken production service may be expedited with verbal approval from the Engineering Lead or CTO, provided a follow-up review and post-mortem occur within 24 hours.
+Emergency hotfixes to restore a broken production service may be expedited with verbal approval from Ronnie A Jeffrey (CTO) or Rahul Balaskandan (CEO), provided a follow-up review and post-mortem occur within 24 hours.

@@ -92,8 +92,8 @@ flowchart LR
 
 | Role | Name | Status | Date |
 | :--- | :--- | :--- | :--- |
-| Engineering Lead | [...] | Pending | YYYY-MM-DD |
-| Engineering Lead / AI Lead (if applicable) | [...] | Pending | YYYY-MM-DD |
+| Ronnie A Jeffrey (CTO) | [...] | Pending | YYYY-MM-DD |
+| John Jusvin J (COO) (Delivery) | [...] | Pending | YYYY-MM-DD |
 
 ---
 

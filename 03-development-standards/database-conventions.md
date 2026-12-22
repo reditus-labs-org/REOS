@@ -1,6 +1,6 @@
 # Database Conventions
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Keep database schemas clean, performant, and safe to evolve in production without data loss or downtime.

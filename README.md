@@ -123,10 +123,10 @@ REOS/
 
 | Responsibility | Owner |
 | :--- | :--- |
-| Overall direction and final approval | CTO |
-| Software engineering, quality, security, and deployment standards | Engineering Lead |
-| AI engineering standards | AI Lead |
-| Project delivery and adoption | Project Lead |
+| Overall direction and final approval | Rahul Balaskandan (CEO) |
+| Engineering, architecture, AI, security, and deployment standards | Ronnie A Jeffrey (CTO) |
+| Project delivery, operations, and adoption | John Jusvin J (COO) |
+| Frontend, UX, and brand/case-study direction | Aswath S (Creative Director) |
 | Improvements and suggestions | Entire team |
 
 ---

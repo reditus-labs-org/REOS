@@ -1,6 +1,6 @@
 # Deployment & Maintenance Standards
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Ensure every Reditus Labs system is deployed predictably, monitored in production, recoverable during incidents, and maintainable after handover.
@@ -44,11 +44,11 @@ Applies to all deployed applications, APIs, background workers, data pipelines, 
 - Leaving alerts unacknowledged or noisy alerts un-tuned ("alert fatigue").
 
 ## 6. Verification
-- Engineering Lead verifies environment isolation, health checks (where applicable), logging, and `DEPLOYMENT.md` before production go-live (`release-checklist.md`).
+- Ronnie A Jeffrey (CTO) verifies environment isolation, health checks (where applicable), logging, and `DEPLOYMENT.md` before production go-live (`release-checklist.md`).
 - Receiving owner signs off on `HANDOVER.md` during project transition.
 
 ## 7. Exceptions
-Single-environment prototypes or internal hackathons may skip Staging isolation only if they hold zero customer data and are explicitly marked non-production by the Engineering Lead.
+Single-environment prototypes or internal hackathons may skip Staging isolation only if they hold zero customer data and are explicitly marked non-production by Ronnie A Jeffrey (CTO).
 
 ## 8. Documents in This Section
 

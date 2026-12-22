@@ -1,6 +1,6 @@
 # Agent Engineering Standards
 
-> **Owner:** AI Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Ronnie A Jeffrey (CTO) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Define safety, reliability, and architectural boundaries for autonomous and semi-autonomous AI agents so they cannot take unintended destructive actions or run away on cost.
@@ -33,4 +33,4 @@ Applies to all LLM workflows that invoke tools, execute multi-step loops, mutate
 - Reviewers audit tool permission scopes and trace logging before merging new agent capabilities.
 
 ## 7. Exceptions
-Fully autonomous write actions without HITL are permitted only for low-risk, reversible operations (e.g., creating a draft ticket) when explicitly approved by the AI Lead and Project Lead in an ADR.
+Fully autonomous write actions without HITL are permitted only for low-risk, reversible operations (e.g., creating a draft ticket) when explicitly approved by Ronnie A Jeffrey (CTO) and John Jusvin J (COO) in an ADR.

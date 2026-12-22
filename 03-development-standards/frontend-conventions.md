@@ -1,6 +1,6 @@
 # Frontend Conventions
 
-> **Owner:** Engineering Lead | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Aswath S (Creative Director) | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 ## 1. Purpose
 Keep web interfaces built at Reditus Labs accessible, responsive, secure, and easy to maintain across projects.
@@ -35,4 +35,4 @@ Applies to all web frontends, internal dashboards, and client-side applications.
 - Automated linting (e.g., `eslint-plugin-jsx-a11y`) runs in CI.
 
 ## 7. Exceptions
-Internal prototypes or one-off admin scripts may defer full keyboard/screen-reader polish until external user rollout, if approved by the Project Lead.
+Internal prototypes or one-off admin scripts may defer full keyboard/screen-reader polish until external user rollout, if approved by John Jusvin J (COO) or Aswath S (Creative Director).
