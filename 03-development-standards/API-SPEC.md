@@ -52,6 +52,7 @@
 | `403` | `FORBIDDEN` | Authenticated user lacks permission |
 | `404` | `NOT_FOUND` | Requested resource does not exist |
 | `409` | `CONFLICT` | Resource state conflict (e.g., duplicate key) |
+| `422` | `UNPROCESSABLE_ENTITY` | Well-formed request with semantic validation errors |
 | `429` | `RATE_LIMITED` | Too many requests |
 | `500` | `INTERNAL_ERROR` | Unexpected server error |
 

@@ -17,7 +17,7 @@ Applies to all REST/HTTP APIs and service-to-service endpoints.
 - **Input Validation:** All request bodies, path params, and query params **MUST** be validated with strict schemas, returning `400` or `422` on invalid input.
 - **Pagination:** List endpoints **MUST** be paginated (`limit` with a hard max cap, e.g., 100) and **MUST NOT** return unbounded result sets.
 - **Idempotency & Rate Limiting:** Mutating endpoints that handle payments, webhooks, or external side effects **MUST** support idempotency keys. Public endpoints **MUST** enforce rate limiting.
-- **Timeouts & Status Codes:** Use standard HTTP status codes (`200`, `201`, `204`, `400`, `401`, `403`, `404`, `409`, `429`, `500`, `503`). Never return `200 OK` with an error payload.
+- **Timeouts & Status Codes:** Use standard HTTP status codes (`200`, `201`, `204`, `400`, `401`, `403`, `404`, `409`, `422`, `429`, `500`, `503`). Never return `200 OK` with an error payload.
 
 ## 4. Recommended Practices
 - Use `camelCase` or `snake_case` consistently across all JSON fields within a service (match the project's primary language/ecosystem and document it in `API-SPEC.md`).

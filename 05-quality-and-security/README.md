@@ -29,7 +29,7 @@ Applies to all backend services, frontend applications, automation scripts, and 
 - Automated vulnerability scanning **MUST** run in CI; Critical and High CVEs in production dependencies **MUST** be patched or explicitly mitigated before release.
 
 ### Release Readiness
-- Every production release **MUST** pass `security-checklist.md` and `release-checklist.md`.
+- Every production release **MUST** pass `release-checklist.md`, and **MUST** pass `security-checklist.md` on initial launch and whenever auth, data handling, or dependencies change.
 
 ## 4. Recommended Practices
 - Enable secret-scanning pre-commit hooks or GitHub push protection on all repositories.

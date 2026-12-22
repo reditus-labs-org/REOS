@@ -141,58 +141,14 @@ Proceed / Rework / Reject
 
 ---
 
-# 03. PRODUCT REQUIREMENTS DOCUMENT (PRD)
+# 03. PRODUCT REQUIREMENTS SUMMARY
 
-## 03.1 Product Goals
+*Link to the canonical `PRD.md` rather than duplicating full requirements here.*
 
-Define the primary outcomes.
-
-## 03.2 User Personas
-
-For each persona:
-
-- Name / role:
-- Responsibilities:
-- Goals:
-- Frustrations:
-- Technical familiarity:
-- Expected outcomes:
-
-## 03.3 User Stories
-
-Format:
-
-As a [user], I want to [action], so that [outcome].
-
-## 03.4 Functional Requirements
-
-| ID | Requirement | Priority | Acceptance Criteria |
-|---|---|---|---|
-| FR-001 | | Must / Should / Could | |
-| FR-002 | | | |
-
-## 03.5 Non-Functional Requirements
-
-- Performance:
-- Availability:
-- Scalability:
-- Security:
-- Accessibility:
-- Reliability:
-- Maintainability:
-- Compatibility:
-
-## 03.6 Business Rules
-
-Define rules that govern how the product operates.
-
-## 03.7 Constraints and Dependencies
-
-Document limitations, external dependencies and assumptions.
-
-## 03.8 Success Criteria
-
-Define measurable conditions for product success.
+- **PRD Link:** [docs/PRD.md]
+- **Primary Goals & Target Outcomes:** [...]
+- **Key Personas:** [...]
+- **Success Criteria Summary:** [...]
 
 ---
 
@@ -283,82 +239,23 @@ Define loading, empty, success, error, disabled, offline and permission-denied s
 
 ---
 
-# 06. SYSTEM ARCHITECTURE
+# 06. SYSTEM ARCHITECTURE SUMMARY
 
-## 06.1 Architecture Overview
+*Link to the canonical `HLD.md` and `ADR`s rather than duplicating full architecture specs here.*
 
-Explain the chosen architectural approach and why it is appropriate.
-
-## 06.2 Architecture Diagram
-
-Attach the high-level system architecture.
-
-## 06.3 Component Architecture
-
-| Component | Responsibility | Technology |
-|---|---|---|
-| Frontend | | |
-| Backend | | |
-| Database | | |
-| Infrastructure | | |
-
-## 06.4 Communication Flow
-
-Document communication between services and components.
-
-## 06.5 Infrastructure Architecture
-
-Document hosting, networking, storage, environments and deployment infrastructure.
-
-## 06.6 Scalability Strategy
-
-Explain expected growth and scaling mechanisms.
-
-## 06.7 Failure Architecture
-
-Document service failures, fallbacks, retries and recovery.
-
-## 06.8 Architecture Decisions
-
-Record important decisions, alternatives considered and trade-offs.
+- **HLD Link:** [docs/HLD.md]
+- **ADRs Link:** [docs/adr/]
+- **Architecture Overview:** [2–3 sentences summarizing the chosen approach and key components]
 
 ---
 
-# 07. DATA AND API DESIGN
+# 07. DATA AND API DESIGN SUMMARY
 
-## 07.1 Data Model
+*Link to `DATABASE-SCHEMA.md` and `API-SPEC.md` rather than duplicating schemas and endpoints here.*
 
-Attach ER diagrams or relevant data models.
-
-## 07.2 Database Design
-
-Document tables, entities, relationships, constraints and indexes.
-
-## 07.3 Data Lifecycle
-
-Explain creation, processing, storage, retention, archival and deletion.
-
-## 07.4 API Specification
-
-For each endpoint:
-
-- Endpoint:
-- Method:
-- Purpose:
-- Authentication:
-- Request schema:
-- Response schema:
-- Validation:
-- Error responses:
-- Rate limits:
-
-## 07.5 Data Security
-
-Document encryption, access policies, sensitive data handling and backup requirements.
-
-## 07.6 API Documentation
-
-Link OpenAPI/Swagger or equivalent documentation.
+- **Database Schema Link:** [docs/DATABASE-SCHEMA.md]
+- **API Spec Link:** [docs/API-SPEC.md]
+- **Key Data & Integration Notes:** [...]
 
 ---
 
@@ -446,79 +343,13 @@ Document local, development, staging and production environments.
 
 ---
 
-# 10. TESTING AND QUALITY ASSURANCE
+# 10. TESTING & RELEASE SUMMARY
 
-## 10.1 Testing Strategy
+*Link to `TEST-PLAN.md` and `DEPLOYMENT.md` rather than duplicating test matrices and deployment runbooks here.*
 
-Define the testing approach.
-
-## 10.2 Test Coverage
-
-- Unit testing:
-- Integration testing:
-- API testing:
-- End-to-end testing:
-- UI testing:
-- Regression testing:
-- Performance testing:
-- Security testing:
-
-## 10.3 Test Scenarios
-
-| Test ID | Scenario | Expected Result | Actual Result | Status |
-|---|---|---|---|---|
-| TC-001 | | | | |
-
-## 10.4 Edge Cases
-
-Document boundary conditions, unexpected inputs and failure scenarios.
-
-## 10.5 Defect Management
-
-| Issue | Severity | Priority | Owner | Resolution |
-|---|---|---|---|---|
-| | | | | |
-
-## 10.6 Release Acceptance
-
-List all conditions that must be met before production release.
-
----
-
-# 11. DEPLOYMENT AND OPERATIONS
-
-## 11.1 Deployment Architecture
-
-Document production infrastructure and deployment process.
-
-## 11.2 CI/CD
-
-Document build, test, approval and deployment pipelines.
-
-## 11.3 Release Strategy
-
-Define versioning, release process and rollback procedures.
-
-## 11.4 Environment Variables and Secrets
-
-Document secure configuration management without storing actual secrets.
-
-## 11.5 Monitoring
-
-- Application health:
-- Infrastructure health:
-- Error tracking:
-- Logs:
-- Performance:
-- Availability:
-
-## 11.6 Backup and Recovery
-
-Document backup schedules, recovery procedures and recovery objectives.
-
-## 11.7 Incident Management
-
-Document incident severity, escalation and response procedures.
+- **Test Plan Link:** [docs/TEST-PLAN.md]
+- **Deployment Runbook Link:** [docs/DEPLOYMENT.md]
+- **Release Highlights & Verification:** [...]
 
 ---
 
@@ -575,35 +406,12 @@ Document scope changes and their impact on timeline, architecture and resources.
 
 ---
 
-# 14. HANDOVER AND MAINTENANCE
+# 14. HANDOVER AND MAINTENANCE SUMMARY
 
-## 14.1 Technical Handover
+*Link to `HANDOVER.md` rather than duplicating operational ownership, access, and maintenance checklists here.*
 
-- Repository:
-- Deployment access:
-- Environment documentation:
-- API documentation:
-- Database documentation:
-- Infrastructure documentation:
-
-## 14.2 Operational Ownership
-
-- Product owner:
-- Technical owner:
-- Support owner:
-- Escalation contact:
-
-## 14.3 Known Limitations
-
-Document outstanding limitations and workarounds.
-
-## 14.4 Maintenance Plan
-
-Define updates, dependency maintenance, monitoring and support expectations.
-
-## 14.5 Future Roadmap
-
-Document planned improvements and their priorities.
+- **Handover Doc Link:** [docs/HANDOVER.md]
+- **Future Roadmap & Lessons Learned:** [...]
 
 ## 14.6 Final Handover Approval
 

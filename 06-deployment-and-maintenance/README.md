@@ -28,7 +28,7 @@ Applies to all deployed applications, APIs, background workers, data pipelines, 
 - When a production incident occurs:
   1. **Mitigate first** (rollback, disable feature flag, or failover) before deep-diving into root cause.
   2. **Communicate** status updates in the designated incident channel.
-  3. **Write a blameless post-mortem** within 48 hours for customer-impacting incidents, capturing root cause and preventive actions.
+  3. **Write a blameless post-mortem** within 48 hours for customer-impacting incidents or near-misses, capturing root cause and preventive actions.
 
 ### Technical Handover
 - Transitioning ownership or concluding active build **MUST** include a completed `HANDOVER.md` and a live walkthrough with the receiving owner.
