@@ -607,8 +607,8 @@ Document planned improvements and their priorities.
 
 ## 14.6 Final Handover Approval
 
-- Engineering approval:
-- QA approval:
+- Engineering Lead approval:
+- Project Lead approval:
 - Product approval:
 - Client approval, where applicable:
 - Handover date:

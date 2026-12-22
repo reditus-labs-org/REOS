@@ -9,7 +9,7 @@ Ensure AI features are measured objectively before release and monitored continu
 Applies to all LLM, RAG, and agentic systems shipped by Reditus Labs.
 
 ## 3. Standards
-- **Evaluation Dataset:** Every production AI feature **MUST** maintain a versioned evaluation dataset (minimum 20–50 representative test cases covering happy paths, edge cases, and adversarial/injection inputs).
+- **Evaluation Dataset:** Every production AI feature **MUST** maintain a versioned evaluation dataset (minimum 20 representative test cases covering happy paths, edge cases, and adversarial/injection inputs).
 - **Pre-Release Eval Gate:** Changes to prompts, models, chunking, or agent tools **MUST** be evaluated against the dataset before merging or releasing, and **MUST** meet defined accuracy/groundedness thresholds.
 - **Telemetry & Logging:** Every production AI request **MUST** log (without exposing raw PII):
   - Model & prompt version

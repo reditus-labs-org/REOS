@@ -2,7 +2,7 @@
 <!-- What changed and why? -->
 
 ## Related Documents / Issues
-- Issue / Ticket: #
+- Linear Issue: [e.g., RL-123 or URL]
 - PRD / HLD / ADR (if applicable):
 
 ## Type of Change
@@ -18,4 +18,4 @@
 - [ ] Self-reviewed against `05-quality-and-security/development-checklist.md`
 - [ ] Updated `Last Reviewed` / `Version` metadata on modified standards (if applicable)
 - [ ] Added an entry under `[Unreleased]` in `CHANGELOG.md`
-- [ ] Requested review from the relevant Domain Owner (`CODEOWNERS`) and at least one other engineer
+- [ ] Requested review from the relevant Domain Owner (or completed solo self-review for Tier 2 work)

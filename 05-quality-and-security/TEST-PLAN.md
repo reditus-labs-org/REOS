@@ -78,7 +78,7 @@
 | Role | Name | Decision | Date |
 | :--- | :--- | :--- | :--- |
 | Engineering Lead | [...] | Pending | YYYY-MM-DD |
-| QA / Project Lead | [...] | Pending | YYYY-MM-DD |
+| Project Lead | [...] | Pending | YYYY-MM-DD |
 
 ---
 

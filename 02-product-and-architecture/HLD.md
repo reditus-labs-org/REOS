@@ -93,7 +93,7 @@ flowchart LR
 | Role | Name | Status | Date |
 | :--- | :--- | :--- | :--- |
 | Engineering Lead | [...] | Pending | YYYY-MM-DD |
-| DevOps / AI Lead (if applicable) | [...] | Pending | YYYY-MM-DD |
+| Engineering Lead / AI Lead (if applicable) | [...] | Pending | YYYY-MM-DD |
 
 ---
 

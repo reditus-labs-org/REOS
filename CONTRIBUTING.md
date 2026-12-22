@@ -11,10 +11,10 @@ Every standard and checklist has an assigned owner responsible for reviewing cha
 | Area | Owner |
 | :--- | :--- |
 | Overall direction, scope, and releases | CTO |
-| `01-engineering-handbook/`, `03-development-standards/`, `05-quality-and-security/` | Engineering Lead |
+| `01-engineering-handbook/`, `03-development-standards/`, `05-quality-and-security/`, `06-deployment-and-maintenance/` | Engineering Lead |
 | `04-ai-engineering/` | AI Lead |
-| `06-deployment-and-maintenance/` | DevOps Lead |
 | `02-product-and-architecture/` templates | Engineering Lead / CTO |
+| Project delivery and adoption | Project Lead |
 
 ---
 
@@ -30,7 +30,7 @@ Every standard and checklist has an assigned owner responsible for reviewing cha
 5. **Open a Pull Request:**
    - Explain **why** the change is needed (cite real project friction or incidents when possible).
    - State what projects or teams are affected.
-   - Request review from the relevant **Domain Owner** and at least **one other engineer**.
+   - Request review from the relevant **Domain Owner** (or follow the solo/Tier 2 self-review path in `01-engineering-handbook/README.md` when working alone on a small-work repo).
 
 ---
 

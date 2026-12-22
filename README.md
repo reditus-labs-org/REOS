@@ -122,10 +122,9 @@ REOS/
 | Responsibility | Owner |
 | :--- | :--- |
 | Overall direction and final approval | CTO |
-| Software engineering standards | Engineering Lead |
+| Software engineering, quality, security, and deployment standards | Engineering Lead |
 | AI engineering standards | AI Lead |
-| Deployment and infrastructure standards | DevOps Lead |
-| Project adoption | Project Lead |
+| Project delivery and adoption | Project Lead |
 | Improvements and suggestions | Entire team |
 
 ---

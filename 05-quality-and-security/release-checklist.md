@@ -1,6 +1,6 @@
 # Release Checklist
 
-> **Owner:** DevOps Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
+> **Owner:** Engineering Lead | **Version:** 1.0.0 | **Status:** Active | **Last Reviewed:** 2026-12-21
 
 **When to Use:** Complete as the final Go / No-Go gate before every production deployment.
 
@@ -21,7 +21,7 @@
 ## 3. Observability & Operations
 - [ ] Structured logging and error/latency alerts are active for the production environment.
 - [ ] Health/readiness endpoint (`/health` or `/ready`) is configured and monitored.
-- [ ] On-call / responsible engineer is available during and immediately after deployment.
+- [ ] The deploying engineer is available during and immediately after deployment to monitor and roll back if needed.
 
 ## 4. Post-Deployment Verification
 - [ ] Release tagged in Git (`vX.Y.Z`) and release notes / `CHANGELOG.md` updated.

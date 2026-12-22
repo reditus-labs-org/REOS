@@ -26,7 +26,7 @@ Applies to all engineers, contractors, and automated bots contributing to any Re
 
 ### Pull Requests
 - Every PR **MUST** have a clear title, a summary of what changed and why, linked issue/PRD/ADR (if applicable), and proof of verification (test output or screenshots).
-- Every PR **MUST** pass CI checks (lint, tests, security scan) and receive at least **one** human approval before merging.
+- Every PR **MUST** pass CI checks (lint, tests, security scan) and receive at least **one** human approval before merging (Tier 1), **or** complete a documented solo self-review against `05-quality-and-security/development-checklist.md` when a single engineer owns a Tier 2 repository.
 - Authors **MUST** self-review their diff against `05-quality-and-security/development-checklist.md` before requesting review.
 
 ### Code Review Responsibilities
